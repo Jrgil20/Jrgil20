@@ -42,16 +42,6 @@ Disfruto muchísimo participar y organizar eventos tech: desde **hackathones de 
 * 🧩 **Programación Competitiva (ICPC & UCAB):** Representante en la Super Regional ICPC Venezuela–Colombia y 1.er / 5.º lugar en competencias locales de la UCAB.
 * 📈 **Actividad Open-Source:** +1,480 contribuciones públicas en el último año (**Top 25 en Venezuela** en [Committers.top](https://committers.top/venezuela.html) y **#19 nacional en WakaTime**), *Beca de Excelencia Arbitrum (UCAB Blockchain & Web3)* y *AWS Generative AI Foundations*.
 
-## 🚀 Proyectos para Explorar y Probar
-
-| Proyecto | Stack | De qué trata | Enlace |
-| :--- | :--- | :--- | :--- |
-| **Smart-Networking** | TypeScript, Solana, IA | dApp para mejorar el networking en eventos, hackathones y comunidades técnicas con incentivos on-chain. | [Demo en Vivo](https://smart-networking.vercel.app) |
-| **SpecLock** | TypeScript, React 18, Ethers.js, Avalanche | Plataforma descentralizada para gestionar proyectos y entregables entre clientes y devs con smart contracts. | [Repositorio](https://github.com/SpecLock/SpeckLock) |
-| **GapTo10** | TypeScript, HTML5, CSS3 | Herramienta web creada para ayudar a estudiantes universitarios a gestionar y proyectar sus notas (4★). | [Demo en Vivo](https://jrgil20.github.io/gapto10-cfpp/) |
-| **Prácticas de Ciberseguridad** | JavaScript, HTML5, Redes | Laboratorio abierto con ejercicios prácticos del microcurso *Seguridad en Redes* dictado en la UCAB (8★). | [Demo en Vivo](https://jrgil20.github.io/PracticasCiberSeguridad/) |
-| **Cinex-Unidos** | Node.js, Express, JS, REST APIs | Plataforma web full-stack de cartelera y boletería virtual impulsada por APIs REST y flujos asíncronos (3★). | [Repositorio](https://github.com/Jrgil20/Cinex-Unidos) |
-
 ## 🛠️ Tecnologías y Herramientas
 
 <div align="center">

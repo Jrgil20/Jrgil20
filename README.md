@@ -34,14 +34,6 @@ Disfruto muchísimo participar y organizar eventos tech: desde **hackathones de 
 * 🧠 **Lo que me apasiona explorar:** Lenguajes de bajo nivel y alto rendimiento (**C, C++, Go, ensamblador NASM**), arquitectura de computadores, seguridad en redes y retos algorítmicos.
 * 🌐 **Comunidad e Innovación:** Agentes NLP con **Azure AI Foundry**, dApps sobre **Solana y Avalanche**, e iniciativas estudiantiles como **IBM Z Student Ambassador (25–26)** y **Lead Organizer de 3 ediciones de GitHub Copilot Dev Days**.
 
-## 🏆 Comunidad, Hackathones y Reconocimientos
-
-* 🤝 **Lead Organizer — GitHub Copilot Dev Days (3 Ediciones) & IBM Z Student Ambassador (2025–2026):** Organización principal de 3 ediciones de *GitHub Copilot Dev Days* (abiertas a toda la comunidad dev), además de talleres prácticos de IA, Python, datasets y computación empresarial en la UCAB.
-* 🥇 **1.er Lugar — SolucionaLab Hackathon (2025):** Co-desarrollo de un agente inteligente de procesamiento de lenguaje natural (NLP) para análisis automatizado de feedback y detección de patrones críticos en tiempo real.
-* ⚡ **Top 27 LATAM — Dev3pack Global Hackathon (Solana Web3, 2026):** Creador de [Smart-Networking](https://smart-networking.vercel.app), una dApp pensada precisamente para conectar desarrolladores en eventos y comunidades tech mediante check-ins on-chain y matchmaking con IA.
-* 🧩 **Programación Competitiva (ICPC & UCAB):** Representante en la Super Regional ICPC Venezuela–Colombia y 1.er / 5.º lugar en competencias locales de la UCAB.
-* 📈 **Actividad Open-Source:** +1,480 contribuciones públicas en el último año (**Top 25 en Venezuela** en [Committers.top](https://committers.top/venezuela.html) y **#19 nacional en WakaTime**), *Beca de Excelencia Arbitrum (UCAB Blockchain & Web3)* y *AWS Generative AI Foundations*.
-
 ## 🛠️ Tecnologías y Herramientas
 
 <div align="center">

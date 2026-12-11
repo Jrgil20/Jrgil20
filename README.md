@@ -91,9 +91,7 @@ También puedes ver otros experimentos y colaboraciones en organizaciones como [
 
 <div align="center">
 
-<a href="https://taplink.cc/JesusGil" target="_blank">
-  <img src="https://img.shields.io/badge/Taplink-JesusGil-10B981?style=for-the-badge&logo=linktree&logoColor=white" height="35" alt="Taplink" />
-</a>
+<a href="https://lounge.ai/@jrgil20"><img src="https://lounge.ai/api/badge/jrgil20" alt="Jesus Rodolfo Gil Farias on AI Lounge" height="28"></a>
 <a href="https://www.linkedin.com/in/jesus-r-gil/" target="_blank">
   <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=Jesus%20R%20Gil&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="LinkedIn" />
 </a>
@@ -106,5 +104,6 @@ También puedes ver otros experimentos y colaboraciones en organizaciones como [
 <a href="mailto:fariasjr223@gmail.com">
   <img src="https://img.shields.io/badge/Email-fariasjr223%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="35" alt="Email" />
 </a>
+
 
 </div>

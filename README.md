@@ -22,7 +22,7 @@
   </a>
 </p>
 
-Estudiante de Informática y IBM Z Student Ambassador apasionado por lenguajes de programación versátiles y multifuncionales como C, Python, Go y NASM.
+Soy **Ingeniero de Software** enfocado en **backend y sistemas de IA**. Curso la tesis de **Ingeniería Informática en la UCAB** y trabajo en backend en producción para clientes de EE. UU.
 
 ## 🛠️ Stack
 

@@ -69,6 +69,8 @@ Soy **Ingeniero de Software** enfocado en **backend y sistemas de IA**. Construy
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JRgil20&theme=midnight-purple&show_icons=1&hide_border=1&layout=compact" alt="JRgil20's Top Languages" height="160" />
 </div>
 
+Actualmente trabajo en **backend en producción** para clientes de EE. UU. y entreno **SLMs locales** con validación AST para mi tesis. También organizo eventos tech y compito en hackathones y programación competitiva; si quieres colaborar, escríbeme.
+
 <div align="center">
 
 <a href="https://lounge.ai/@jrgil20"><img src="https://lounge.ai/api/badge/jrgil20" alt="AI Lounge" height="28"></a>

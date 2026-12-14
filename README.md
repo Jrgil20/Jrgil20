@@ -22,7 +22,7 @@
   </a>
 </p>
 
-Soy **Ingeniero de Software** enfocado en **backend y sistemas de IA**. Curso la tesis de **Ingeniería Informática en la UCAB** y trabajo en backend en producción para clientes de EE. UU. con **TypeScript, Supabase y PostgreSQL**.
+Soy **Ingeniero de Software** enfocado en **backend y sistemas de IA**. Curso la tesis de **Ingeniería Informática en la UCAB** y trabajo en backend en producción para clientes de EE. UU.
 
 ## 🛠️ Stack
 
@@ -73,7 +73,7 @@ Soy **Ingeniero de Software** enfocado en **backend y sistemas de IA**. Curso la
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" height="26" alt="PyTorch" />
 </p>
 
-Mi stack de **IA local** gira alrededor de NVIDIA: entreno y ajusto SLMs en **DGX Spark** con **QLoRA** sobre **Qwen**, los llevo a **GGUF** para **Ollama / llama.cpp** y publico los resultados en **Hugging Face**, con validación AST para mantener la arquitectura bajo control.
+Trabajo principalmente con **TypeScript, Python, Supabase y PostgreSQL** para APIs y backends. En **IA local** uso **NVIDIA DGX Spark** para entrenar y ajustar SLMs con **QLoRA** sobre **Qwen**, llevarlos a **GGUF** para **Ollama / llama.cpp** y publicarlos en **Hugging Face**, con validación AST para cuidar la arquitectura.
 
 ## 📊 GitHub
 
@@ -82,7 +82,7 @@ Mi stack de **IA local** gira alrededor de NVIDIA: entreno y ajusto SLMs en **DG
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JRgil20&theme=midnight-purple&show_icons=1&hide_border=1&layout=compact" alt="JRgil20's Top Languages" height="160" />
 </div>
 
-Fuera del código, organizo eventos tech y compito en hackathones y programación competitiva (ICPC / Codeforces). Si quieres colaborar o hablar de backend, IA local o sistemas, escríbeme.
+En comunidad, organizo eventos tech y compito en hackathones y programación competitiva (ICPC / Codeforces). Si quieres colaborar o hablar de backend, IA local o sistemas, escríbeme.
 
 <div align="center">
 

@@ -63,19 +63,17 @@ Soy **Ingeniero de Software** enfocado en **backend y sistemas de IA**. Curso la
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/NVIDIA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" height="26" alt="NVIDIA" />
-  <img src="https://img.shields.io/badge/DGX_Spark-000000?style=for-the-badge&logo=nvidia&logoColor=76B900" height="26" alt="DGX Spark" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" height="26" alt="Ollama" />
-  <img src="https://img.shields.io/badge/llama.cpp-333333?style=for-the-badge&logoColor=white" height="26" alt="llama.cpp" />
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" height="26" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/Qwen-6950EF?style=for-the-badge&logo=qwen&logoColor=white" height="26" alt="Qwen" />
+  <img src="https://img.shields.io/badge/NVIDIA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" height="28" alt="NVIDIA" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" height="28" alt="Ollama" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" height="28" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/Qwen-6950EF?style=for-the-badge&logo=qwen&logoColor=white" height="28" alt="Qwen" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" height="26" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/OpenCode-111111?style=for-the-badge&logo=opencode&logoColor=white" height="26" alt="OpenCode" />
-  <img src="https://img.shields.io/badge/DeepSeek-5786FE?style=for-the-badge&logo=deepseek&logoColor=white" height="26" alt="DeepSeek" />
-  <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" height="26" alt="GitHub Copilot" />
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" height="28" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/OpenCode-111111?style=for-the-badge&logo=opencode&logoColor=white" height="28" alt="OpenCode" />
+  <img src="https://img.shields.io/badge/DeepSeek-5786FE?style=for-the-badge&logo=deepseek&logoColor=white" height="28" alt="DeepSeek" />
+  <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" height="28" alt="GitHub Copilot" />
 </p>
 
 Trabajo principalmente con **TypeScript, Python, Supabase y PostgreSQL** para APIs y backends. En **IA**, entreno SLMs locales en **DGX Spark** con **QLoRA/GGUF** (Ollama, llama.cpp, Hugging Face) y uso **Claude Code, OpenCode, DeepSeek y GitHub Copilot** como harnesses de desarrollo.

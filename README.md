@@ -27,58 +27,14 @@ Soy **Ingeniero de Software** enfocado en **backend y sistemas de IA**. Curso la
 ## 🛠️ Stack
 
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="34" alt="TypeScript" title="TypeScript" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="34" alt="JavaScript" title="JavaScript" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="34" alt="Node.js" title="Node.js" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="34" alt="Express" title="Express" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="34" alt="Python" title="Python" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="34" alt="Java" title="Java" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="34" alt="C" title="C" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="34" alt="C++" title="C++" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="34" alt="Go" title="Go" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="34" alt="React" title="React" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="34" alt="Tailwind CSS" title="Tailwind CSS" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="34" alt="PostgreSQL" title="PostgreSQL" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="34" alt="MySQL" title="MySQL" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="34" alt="Docker" title="Docker" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="34" alt="Git" title="Git" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="34" alt="Bash" title="Bash" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="34" alt="VS Code" title="VS Code" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="32" alt="TypeScript" title="TypeScript" /><img width="8" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="32" alt="JavaScript" title="JavaScript" /><img width="8" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="32" alt="Node.js" title="Node.js" /><img width="8" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="32" alt="Express" title="Express" /><img width="8" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="32" alt="Python" title="Python" /><img width="8" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="32" alt="Java" title="Java" /><img width="8" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="32" alt="C" title="C" /><img width="8" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="32" alt="C++" title="C++" /><img width="8" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="32" alt="Go" title="Go" /><img width="8" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="32" alt="React" title="React" /><img width="8" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="32" alt="Tailwind CSS" title="Tailwind CSS" /><img width="8" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="32" alt="PostgreSQL" title="PostgreSQL" /><img width="8" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="32" alt="MySQL" title="MySQL" /><img width="8" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="32" alt="Docker" title="Docker" /><img width="8" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="32" alt="Git" title="Git" /><img width="8" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="32" alt="Bash" title="Bash" /><img width="8" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="32" alt="VS Code" title="VS Code" />
 </div>
 
 <p align="center">
-  <img src="https://cdn.simpleicons.org/nvidia/76B900" height="34" alt="NVIDIA" title="NVIDIA" />
-  <img width="10" />
-  <img src="https://cdn.simpleicons.org/ollama/8B949E" height="34" alt="Ollama" title="Ollama" />
-  <img width="10" />
-  <img src="https://cdn.simpleicons.org/huggingface/FFD21E" height="34" alt="Hugging Face" title="Hugging Face" />
-  <img width="10" />
-  <img src="https://cdn.simpleicons.org/qwen/6950EF" height="34" alt="Qwen" title="Qwen" />
-  <img width="10" />
-  <img src="https://cdn.simpleicons.org/claudecode/D97757" height="34" alt="Claude Code" title="Claude Code" />
-  <img width="10" />
-  <img src="https://cdn.simpleicons.org/opencode/8B949E" height="34" alt="OpenCode" title="OpenCode" />
-  <img width="10" />
-  <img src="https://cdn.simpleicons.org/deepseek/5786FE" height="34" alt="DeepSeek" title="DeepSeek" />
+  <img src="https://cdn.simpleicons.org/nvidia/76B900" height="32" alt="NVIDIA" title="NVIDIA" /><img width="8" /><img src="https://cdn.simpleicons.org/ollama/8B949E" height="32" alt="Ollama" title="Ollama" /><img width="8" /><img src="https://cdn.simpleicons.org/huggingface/FFD21E" height="32" alt="Hugging Face" title="Hugging Face" /><img width="8" /><img src="https://cdn.simpleicons.org/qwen/6950EF" height="32" alt="Qwen" title="Qwen" /><img width="8" /><img src="https://cdn.simpleicons.org/claudecode/D97757" height="32" alt="Claude Code" title="Claude Code" /><img width="8" /><img src="https://cdn.simpleicons.org/opencode/8B949E" height="32" alt="OpenCode" title="OpenCode" /><img width="8" /><img src="https://cdn.simpleicons.org/deepseek/5786FE" height="32" alt="DeepSeek" title="DeepSeek" /><img width="8" /><img src="https://cdn.simpleicons.org/zedindustries/084CCF" height="32" alt="Zed" title="Zed" /><img width="8" /><img src="https://cdn.simpleicons.org/cursor/8B949E" height="32" alt="Cursor" title="Cursor" />
 </p>
 
-Trabajo principalmente con **TypeScript, Python, Supabase y PostgreSQL** para APIs y backends. En **IA**, entreno SLMs locales en **DGX Spark** con **QLoRA/GGUF** (Ollama, llama.cpp, Hugging Face) y uso **Claude Code, OpenCode y DeepSeek** como harnesses de desarrollo.
+Trabajo principalmente con **TypeScript, Python, Supabase y PostgreSQL** para APIs y backends. En **IA**, entreno SLMs locales en **DGX Spark** con **QLoRA/GGUF** (Ollama, llama.cpp, Hugging Face) y uso **Claude Code, OpenCode, DeepSeek, Zed y Cursor** en mi flujo de desarrollo.
 
 ## 📊 GitHub
 

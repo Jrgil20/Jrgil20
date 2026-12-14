@@ -22,7 +22,7 @@
   </a>
 </p>
 
-Soy **Ingeniero de Software** enfocado en **backend y sistemas de IA**. Construyo con **TypeScript, Python, Supabase y PostgreSQL**, entreno SLMs locales con validación AST y curso la tesis de **Ingeniería Informática en la UCAB**.
+Soy **Ingeniero de Software** enfocado en **backend y sistemas de IA**. Curso la tesis de **Ingeniería Informática en la UCAB** y trabajo en backend en producción para clientes de EE. UU. con **TypeScript, Supabase y PostgreSQL**.
 
 ## 🛠️ Stack
 
@@ -62,6 +62,19 @@ Soy **Ingeniero de Software** enfocado en **backend y sistemas de IA**. Construy
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="34" alt="VS Code" title="VS Code" />
 </div>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/NVIDIA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" height="26" alt="NVIDIA" />
+  <img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logoColor=white" height="26" alt="CUDA" />
+  <img src="https://img.shields.io/badge/DGX_Spark-000000?style=for-the-badge&logo=nvidia&logoColor=76B900" height="26" alt="DGX Spark" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" height="26" alt="Ollama" />
+  <img src="https://img.shields.io/badge/llama.cpp-333333?style=for-the-badge&logoColor=white" height="26" alt="llama.cpp" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" height="26" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/Qwen-6950EF?style=for-the-badge&logo=qwen&logoColor=white" height="26" alt="Qwen" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" height="26" alt="PyTorch" />
+</p>
+
+Mi stack de **IA local** gira alrededor de NVIDIA: entreno y ajusto SLMs en **DGX Spark** con **QLoRA** sobre **Qwen**, los llevo a **GGUF** para **Ollama / llama.cpp** y publico los resultados en **Hugging Face**, con validación AST para mantener la arquitectura bajo control.
+
 ## 📊 GitHub
 
 <div align="center">
@@ -69,7 +82,7 @@ Soy **Ingeniero de Software** enfocado en **backend y sistemas de IA**. Construy
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JRgil20&theme=midnight-purple&show_icons=1&hide_border=1&layout=compact" alt="JRgil20's Top Languages" height="160" />
 </div>
 
-Actualmente trabajo en **backend en producción** para clientes de EE. UU. y entreno **SLMs locales** con validación AST para mi tesis. También organizo eventos tech y compito en hackathones y programación competitiva; si quieres colaborar, escríbeme.
+Fuera del código, organizo eventos tech y compito en hackathones y programación competitiva (ICPC / Codeforces). Si quieres colaborar o hablar de backend, IA local o sistemas, escríbeme.
 
 <div align="center">
 

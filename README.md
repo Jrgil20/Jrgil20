@@ -2,7 +2,7 @@
 
 # 👋 ¡Hola! Soy Jesús Gil (@Jrgil20)
 
-### Software Engineer · Backend & Sistemas de IA · Bajo Nivel & Programación Competitiva
+### Software Engineer · Backend & AI Systems
 
 <p align="center">
   <a href="https://jrgil20.github.io/ProfessionalPortfolio/" target="_blank">
@@ -17,37 +17,12 @@
   <a href="https://codeforces.com/profile/Jrgil20" target="_blank">
     <img src="https://img.shields.io/badge/Codeforces-Jrgil20-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" height="28" alt="Codeforces" />
   </a>
-</p>
-
-<p align="center">
   <a href="https://www.credly.com/badges/d5bba642-e9df-4598-9ff4-f0d94eddcb06" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-Foundations_Certified-181717?style=for-the-badge&logo=github&logoColor=white" height="28" alt="GitHub Foundations" />
   </a>
-  <a href="https://wakatime.com/@d7762116-da4a-46bb-85a2-830cd446d82b" target="_blank">
-    <img src="https://wakatime.com/badge/user/d7762116-da4a-46bb-85a2-830cd446d82b.svg?style=for-the-badge" height="28" alt="WakaTime" />
-  </a>
 </p>
 
-Soy **Ingeniero de Software** enfocado en **backend y sistemas de IA**, apasionado por entender cómo funcionan las cosas por debajo del capó y construir soluciones reales en comunidad. Curso la tesis de **Ingeniería Informática en la UCAB** (carga académica 100% completada, disponible full-time desde enero 2027) y actualmente despliego sistemas en producción para clientes de EE. UU. con **TypeScript, Supabase y PostgreSQL**, mientras entreno modelos de lenguaje pequeños (SLMs) con validación AST.
-
-Me muevo entre el desarrollo **Backend / Full-Stack**, la **IA aplicada**, los **sistemas de bajo nivel**, la **ciberseguridad** y la **programación competitiva**. Disfruto muchísimo participar y organizar eventos tech: desde **hackathones de IA y Web3** hasta **competencias algorítmicas (ICPC / Codeforces)** y **Game Jams**.
-
-## 🏆 Logros y experiencia destacada
-
-* 🥇 **Platanus Hack 26 (2026) — 1.er lugar Venezuela:** con [**mus3o**](https://github.com/Jrgil20/mus3o), un palacio de la memoria 3D en React Three Fiber y un motor Monte Carlo sobre 52 comunas; en la final presencial de Santiago de Chile quedamos **#11 de 48 equipos (Top 23%) en Ejecución**.
-* 💼 **Backend en producción — Zivo (cliente EE. UU.: Ortega Dry Cleaners):** plataforma de rastreo de órdenes y notificaciones SMS/WhatsApp con Supabase Edge Functions, PostgreSQL con RLS, webhooks idempotentes y Twilio A2P.
-* 🤖 **Edge Clean Copilot 1.5B:** modelo de código de 1.5B afinado con QLoRA sobre Qwen2.5-Coder en NVIDIA DGX Spark, cuantizado a GGUF y acoplado a un validador AST que impone Clean Architecture offline. Publicado en [Hugging Face](https://huggingface.co/jrgil/edge-clean-copilot-1.5b-gguf).
-* 🥇 **SolucionaLab Hackathon — Mercantil Seguros (2025) — 1.er lugar:** agente NLP con Azure AI Foundry para automatizar el análisis de feedback, detectar patrones críticos y validar incumplimientos de SLA.
-* 🌎 **Dev3pack Global Hackathon (2026) — Top 27 LATAM:** dApp **Smart-Networking** con registros on-chain en Solana y matchmaking con IA.
-* 🏢 **IBM Z Student Ambassador (cohortes 2025–2027):** charla *Introduction to Enterprise Computing* en la UCAB y formación de estudiantes en Python, datasets y COBOL durante IBM Z Career Connection.
-* 🎤 **Lead Organizer — GitHub Copilot Dev Days (3 ediciones):** agenda técnica, logística y sesiones prácticas de ingeniería de prompts, depuración asistida y validación de código en tiempo real.
-* 💻 **ICPC & UCAB (2024–2025):** representante de la UCAB en la Super Regional Venezuela–Colombia; 1.er y 5.º lugar en competencias locales de programación algorítmica.
-
-## ⚙️ Lo que hago
-
-* ⚙️ **Backend & Sistemas de IA:** APIs y backends con **TypeScript, Node.js, Python, FastAPI, Supabase (RLS, Edge Functions), PostgreSQL y MySQL**; LLMs/SLMs locales, QLoRA, GGUF/llama.cpp, RAG y servidores MCP.
-* 🧠 **Bajo nivel y algoritmos:** **C, C++, Go, ensamblador NASM, COBOL (básico)**, arquitectura de computadores, seguridad en redes y retos algorítmicos.
-* 🌐 **Comunidad e innovación:** hackathones de IA y Web3 (**Solana, Avalanche**), iniciativas estudiantiles y eventos como **IBM Z Student Ambassador** y **GitHub Copilot Dev Days**.
+Soy **Ingeniero de Software** enfocado en **backend y sistemas de IA**. Curso la tesis de **Ingeniería Informática en la UCAB** (carga académica completada; disponible full-time desde enero 2027) y despliego sistemas en producción para clientes de EE. UU. con **TypeScript, Supabase y PostgreSQL**. También entreno SLMs locales con validación AST y gané el **1.er lugar nacional en Platanus Hack 26**.
 
 ## 🛠️ Tecnologías y Herramientas
 
@@ -94,15 +69,9 @@ Me muevo entre el desarrollo **Backend / Full-Stack**, la **IA aplicada**, los *
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JRgil20&theme=midnight-purple&show_icons=1&hide_border=1&layout=compact" alt="JRgil20's Top Languages" height="160" />
 </div>
 
-## 🤝 ¿Colaboramos o Armamos Equipo?
+## 🤝 ¿Colaboramos?
 
-Siempre estoy abierto a conectar con otros desarrolladores, estudiantes y entusiastas tech para:
-
-* 🌍 **Open-Source con impacto social y educativo:** Herramientas para educación digital, recursos para estudiantes y ciberseguridad accesible.
-* 🚀 **Hackathones, Game Jams y Comunidades:** Armar equipo para construir prototipos en IA, Web3, sistemas o desarrollo de videojuegos, así como participar en la próxima edición de *GitHub Copilot Dev Days*.
-* 💬 **Charlar de código:** Sistemas de bajo nivel, retos de programación competitiva, arquitectura backend, IA local o nuevos proyectos.
-
-También puedes ver otros experimentos y colaboraciones en organizaciones como [@SpecLock](https://github.com/SpecLock/SpeckLock) o en mi cuenta secundaria [@JesusRgil](https://github.com/JesusRgil). ¡Escríbeme con confianza por cualquiera de mis redes!
+Abierto a open-source, hackathones, game jams y equipos de IA o Web3. También puedes ver colaboraciones en [@SpecLock](https://github.com/SpecLock/SpeckLock) o en mi cuenta secundaria [@JesusRgil](https://github.com/JesusRgil). ¡Escríbeme con confianza!
 
 <div align="center">
 
@@ -118,6 +87,9 @@ También puedes ver otros experimentos y colaboraciones en organizaciones como [
 </a>
 <a href="mailto:fariasjr223@gmail.com">
   <img src="https://img.shields.io/badge/Email-fariasjr223%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="35" alt="Email" />
+</a>
+<a href="https://wakatime.com/@d7762116-da4a-46bb-85a2-830cd446d82b" target="_blank">
+  <img src="https://wakatime.com/badge/user/d7762116-da4a-46bb-85a2-830cd446d82b.svg?style=for-the-badge" height="28" alt="WakaTime" />
 </a>
 
 </div>

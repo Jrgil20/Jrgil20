@@ -31,14 +31,14 @@ Soy **Ingeniero de Software** enfocado en **backend y sistemas de IA**. Curso la
 </div>
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="32" alt="VS Code" title="VS Code" /><img width="8" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="32" alt="Bash" title="Bash" /><img width="8" /><img src="https://cdn.simpleicons.org/zedindustries/084CCF" height="32" alt="Zed" title="Zed" /><img width="8" /><img src="https://cdn.simpleicons.org/cursor/8B949E" height="32" alt="Cursor" title="Cursor" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="32" alt="VS Code" title="VS Code" /><img width="8" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/antigravity/antigravity-original.svg" height="32" alt="Antigravity" title="Antigravity" /><img width="8" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="32" alt="Bash" title="Bash" /><img width="8" /><img src="https://cdn.simpleicons.org/zedindustries/084CCF" height="32" alt="Zed" title="Zed" /><img width="8" /><img src="https://cdn.simpleicons.org/cursor/8B949E" height="32" alt="Cursor" title="Cursor" />
 </p>
 
 <p align="center">
   <img src="https://cdn.simpleicons.org/nvidia/76B900" height="32" alt="NVIDIA" title="NVIDIA" /><img width="8" /><img src="https://cdn.simpleicons.org/ollama/8B949E" height="32" alt="Ollama" title="Ollama" /><img width="8" /><img src="https://cdn.simpleicons.org/huggingface/FFD21E" height="32" alt="Hugging Face" title="Hugging Face" /><img width="8" /><img src="https://cdn.simpleicons.org/qwen/6950EF" height="32" alt="Qwen" title="Qwen" /><img width="8" /><img src="https://cdn.simpleicons.org/claudecode/D97757" height="32" alt="Claude Code" title="Claude Code" /><img width="8" /><img src="https://cdn.simpleicons.org/opencode/8B949E" height="32" alt="OpenCode" title="OpenCode" /><img width="8" /><img src="https://cdn.simpleicons.org/deepseek/5786FE" height="32" alt="DeepSeek" title="DeepSeek" />
 </p>
 
-Trabajo principalmente con **TypeScript, Python, Supabase y PostgreSQL** para APIs y backends. En **IA**, entreno SLMs locales en **DGX Spark** con **QLoRA/GGUF** (Ollama, llama.cpp, Hugging Face) y uso **Claude Code, OpenCode, DeepSeek, Zed y Cursor** en mi flujo de desarrollo.
+Trabajo principalmente con **TypeScript, Python, Supabase y PostgreSQL** para APIs y backends. En **IA**, entreno SLMs locales en **DGX Spark** con **QLoRA/GGUF** (Ollama, llama.cpp, Hugging Face) y uso **Claude Code, OpenCode, DeepSeek, Antigravity, Zed y Cursor** en mi flujo de desarrollo.
 
 ## 📊 GitHub
 

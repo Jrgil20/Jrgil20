@@ -65,10 +65,7 @@ Soy **Ingeniero de Software** enfocado en **backend y sistemas de IA**. Curso la
 <p align="center">
   <img src="https://cdn.simpleicons.org/nvidia/76B900" height="34" alt="NVIDIA" title="NVIDIA" />
   <img width="10" />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/ollama/ffffff" />
-    <img src="https://cdn.simpleicons.org/ollama/000000" height="34" alt="Ollama" title="Ollama" />
-  </picture>
+  <img src="https://cdn.simpleicons.org/ollama/8B949E" height="34" alt="Ollama" title="Ollama" />
   <img width="10" />
   <img src="https://cdn.simpleicons.org/huggingface/FFD21E" height="34" alt="Hugging Face" title="Hugging Face" />
   <img width="10" />
@@ -76,20 +73,12 @@ Soy **Ingeniero de Software** enfocado en **backend y sistemas de IA**. Curso la
   <img width="10" />
   <img src="https://cdn.simpleicons.org/claudecode/D97757" height="34" alt="Claude Code" title="Claude Code" />
   <img width="10" />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/opencode/ffffff" />
-    <img src="https://cdn.simpleicons.org/opencode/000000" height="34" alt="OpenCode" title="OpenCode" />
-  </picture>
+  <img src="https://cdn.simpleicons.org/opencode/8B949E" height="34" alt="OpenCode" title="OpenCode" />
   <img width="10" />
   <img src="https://cdn.simpleicons.org/deepseek/5786FE" height="34" alt="DeepSeek" title="DeepSeek" />
-  <img width="10" />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/githubcopilot/ffffff" />
-    <img src="https://cdn.simpleicons.org/githubcopilot/000000" height="34" alt="GitHub Copilot" title="GitHub Copilot" />
-  </picture>
 </p>
 
-Trabajo principalmente con **TypeScript, Python, Supabase y PostgreSQL** para APIs y backends. En **IA**, entreno SLMs locales en **DGX Spark** con **QLoRA/GGUF** (Ollama, llama.cpp, Hugging Face) y uso **Claude Code, OpenCode, DeepSeek y GitHub Copilot** como harnesses de desarrollo.
+Trabajo principalmente con **TypeScript, Python, Supabase y PostgreSQL** para APIs y backends. En **IA**, entreno SLMs locales en **DGX Spark** con **QLoRA/GGUF** (Ollama, llama.cpp, Hugging Face) y uso **Claude Code, OpenCode y DeepSeek** como harnesses de desarrollo.
 
 ## 📊 GitHub
 

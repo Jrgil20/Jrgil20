@@ -8,7 +8,7 @@
   <a href="https://jrgil20.github.io/ProfessionalPortfolio/" target="_blank">
     <img src="https://img.shields.io/badge/Portafolio-jrgil20.github.io-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" height="28" alt="Portafolio" />
   </a>
-  <a href="https://www.linkedin.com/in/jesusgil-engineer" target="_blank">
+  <a href="https://www.linkedin.com/in/jesus-r-gil/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Jes%C3%BAs_Gil-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="28" alt="LinkedIn" />
   </a>
   <a href="https://huggingface.co/jrgil" target="_blank">

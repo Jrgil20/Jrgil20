@@ -23,6 +23,8 @@ IGNORED = {"HTML", "CSS", "SCSS", "Jupyter Notebook"}
 # Forks de hackathon o en equipo con trabajo propio sustancial. El resto de los forks no cuenta.
 OWN_FORKS = {"mus3o", "live-presenter", "Root", "stack-up"}
 TOP = 6
+# GitHub da a Python un azul casi igual al de TypeScript y en la barra se confunden.
+COLORS = {"Python": "#f0883e"}
 OTHER = {"es": "Otros", "en": "Other"}
 CARDS = {"stats.svg": {"width": 840, "margin": 44, "bar": 306, "columns": 4}, "stats-mobile.svg": {"width": 420, "margin": 26, "bar": 481.5, "columns": 2}}
 ROWS, COLUMNS = 4, 13  # 52 semanas: cada fila es un trimestre
@@ -87,7 +89,7 @@ def top_languages(repos):
             name = edge["node"]["name"]
             if name not in IGNORED:
                 sizes[name] = sizes.get(name, 0) + edge["size"]
-                colors[name] = edge["node"]["color"] or "#8b949e"
+                colors[name] = COLORS.get(name) or edge["node"]["color"] or "#8b949e"
     total = sum(sizes.values())
     if not total:
         raise RuntimeError("GitHub no devolvió lenguajes")

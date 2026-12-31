@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/perfil/hero-mobile.svg" />
-  <img src="./assets/perfil/hero.svg" width="784" alt="Jesús Gil (@Jrgil20): Backend & AI Systems, Caracas, Venezuela" />
+  <img src="./assets/perfil/hero.svg" width="784" alt="Jr. Gil, Jesus Gil (@Jrgil20): Backend & AI Systems, Caracas, Venezuela" />
 </picture>
 
 <p align="center">
@@ -10,7 +10,7 @@
     <img src="https://img.shields.io/badge/Portafolio-jrgil20.github.io-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" height="28" alt="Portafolio" />
   </a>
   <a href="https://www.linkedin.com/in/jesus-r-gil/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Jes%C3%BAs_Gil-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="28" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Jesus_Gil-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="28" alt="LinkedIn" />
   </a>
   <a href="https://huggingface.co/jrgil" target="_blank">
     <img src="https://img.shields.io/badge/Hugging_Face-jrgil-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" height="28" alt="Hugging Face" />

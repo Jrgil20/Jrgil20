@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/perfil/hero-mobile.svg" />
-  <img src="./assets/perfil/hero.svg" width="784" alt="Jesus Gil, Jr. Gil (@Jrgil20): Backend & Applied AI, Ingeniero de Software, Caracas, Venezuela" />
+  <img src="./assets/perfil/hero.svg" width="690" alt="Jesus Gil, Jr. Gil (@Jrgil20): Backend & Applied AI, Ingeniero de Software, Caracas, Venezuela" />
 </picture>
 
 <p align="center">
@@ -30,16 +30,16 @@
 <a href="https://github.com/Jrgil20/dev-ai-toolkit">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/proyectos/dev-ai-toolkit-mobile.svg" />
-    <img src="./assets/proyectos/dev-ai-toolkit.svg" width="784" alt="dev-ai-toolkit: skills y subagentes compartidos entre herramientas de IA" />
+    <img src="./assets/proyectos/dev-ai-toolkit.svg" width="690" alt="dev-ai-toolkit: skills y subagentes compartidos entre herramientas de IA" />
   </picture>
 </a>
 
 <div align="center">
 
-<a href="https://github.com/Jrgil20/mus3o"><img src="./assets/proyectos/mus3o-mobile.svg" width="390" align="top" alt="mus3o: convierte tus apuntes en un museo 3D" /></a>
-<a href="https://github.com/Jrgil20/edge-clean-copilot"><img src="./assets/proyectos/edge-clean-copilot-mobile.svg" width="390" align="top" alt="Edge Clean Copilot: modelo pequeño que refactoriza TypeScript sin conexión" /></a>
-<a href="https://github.com/Jrgil20/contextreel"><img src="./assets/proyectos/contextreel-mobile.svg" width="390" align="top" alt="ContextReel: de un texto a un video con voz y subtítulos" /></a>
-<a href="https://github.com/NRC25783-G4-ArrowMaze/arrowmaze-game"><img src="./assets/proyectos/arrowmaze-game-mobile.svg" width="390" align="top" alt="Arrow Maze: juego de puzzle con flechas sobre un tablero de nodos conectados" /></a>
+<a href="https://github.com/Jrgil20/mus3o"><img src="./assets/proyectos/mus3o-mobile.svg" width="343" align="top" alt="mus3o: convierte tus apuntes en un museo 3D" /></a>
+<a href="https://github.com/Jrgil20/edge-clean-copilot"><img src="./assets/proyectos/edge-clean-copilot-mobile.svg" width="343" align="top" alt="Edge Clean Copilot: modelo pequeño que refactoriza TypeScript sin conexión" /></a>
+<a href="https://github.com/Jrgil20/contextreel"><img src="./assets/proyectos/contextreel-mobile.svg" width="343" align="top" alt="ContextReel: de un texto a un video con voz y subtítulos" /></a>
+<a href="https://github.com/NRC25783-G4-ArrowMaze/arrowmaze-game"><img src="./assets/proyectos/arrowmaze-game-mobile.svg" width="343" align="top" alt="Arrow Maze: juego de puzzle con flechas sobre un tablero de nodos conectados" /></a>
 
 </div>
 
@@ -49,8 +49,8 @@ Para estudiantes, y se usan desde el navegador: [abrir GapTo10](https://nodosapi
 
 <div align="center">
 
-<a href="https://github.com/NodoSapien/gapto10-cfpp"><img src="./assets/proyectos/gapto10-cfpp-mobile.svg" width="390" align="top" alt="GapTo10: qué notas te faltan para aprobar cada materia" /></a>
-<a href="https://github.com/NodoSapien/PerspectivaHoraria"><img src="./assets/proyectos/PerspectivaHoraria-mobile.svg" width="390" align="top" alt="PerspectivaHoraria: arma tu horario universitario" /></a>
+<a href="https://github.com/NodoSapien/gapto10-cfpp"><img src="./assets/proyectos/gapto10-cfpp-mobile.svg" width="343" align="top" alt="GapTo10: qué notas te faltan para aprobar cada materia" /></a>
+<a href="https://github.com/NodoSapien/PerspectivaHoraria"><img src="./assets/proyectos/PerspectivaHoraria-mobile.svg" width="343" align="top" alt="PerspectivaHoraria: arma tu horario universitario" /></a>
 
 </div>
 
@@ -75,7 +75,7 @@ Para estudiantes, y se usan desde el navegador: [abrir GapTo10](https://nodosapi
 <div align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/stats-mobile.svg" />
-    <img src="./assets/stats.svg" width="784" alt="Actividad de Jrgil20 en GitHub durante el último año y lenguajes más usados" />
+    <img src="./assets/stats.svg" width="690" alt="Actividad de Jrgil20 en GitHub durante el último año y lenguajes más usados" />
   </picture>
 </div>
 

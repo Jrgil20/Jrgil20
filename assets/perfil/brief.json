@@ -1,0 +1,21 @@
+{
+  "repo": "Jrgil20/Jrgil20",
+  "lang": "es",
+  "accent": "blue",
+  "motif": "blueprint",
+  "title": "Jesús Gil",
+  "tagline": {
+    "text": "Backend & AI Systems"
+  },
+  "badge": {
+    "text": "@Jrgil20 · Caracas, Venezuela"
+  },
+  "cover": {
+    "for": "repo",
+    "title": 56,
+    "text": 22
+  },
+  "scenes": [
+    "hero"
+  ]
+}

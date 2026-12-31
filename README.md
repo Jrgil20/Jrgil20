@@ -14,8 +14,8 @@
   <a href="https://huggingface.co/jrgil" target="_blank">
     <img src="https://img.shields.io/badge/Hugging_Face-jrgil-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" height="28" alt="Hugging Face" />
   </a>
-  <a href="https://codeforces.com/profile/Jrgil20" target="_blank">
-    <img src="https://img.shields.io/badge/Codeforces-Jrgil20-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" height="28" alt="Codeforces" />
+  <a href="https://codeforces.com/profile/Jrg20" target="_blank">
+    <img src="https://img.shields.io/badge/Codeforces-Jrg20-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" height="28" alt="Codeforces" />
   </a>
   <a href="https://www.credly.com/badges/d5bba642-e9df-4598-9ff4-f0d94eddcb06" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-Foundations_Certified-181717?style=for-the-badge&logo=github&logoColor=white" height="28" alt="GitHub Foundations" />

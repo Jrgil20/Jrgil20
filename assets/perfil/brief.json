@@ -17,5 +17,9 @@
   },
   "scenes": [
     "hero"
-  ]
+  ],
+  "role": {
+    "es": "Ingeniero de Software",
+    "en": "Software Engineer"
+  }
 }

@@ -4,10 +4,15 @@
 svg{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
 @keyframes rise{from{opacity:0;transform:translateY(10px)}}.rise{animation:rise .7s ease-out backwards}@keyframes k0{0%{opacity:0}2.49%{opacity:1}97.26%{opacity:0}100%{opacity:0}}.k0{animation:k0 18.2s step-end infinite}@keyframes k1{0%{opacity:0}2.79%{opacity:1}97.10%{opacity:0}100%{opacity:0}}.k1{animation:k1 18.2s step-end infinite}@keyframes k2{0%{opacity:0}3.10%{opacity:1}96.93%{opacity:0}100%{opacity:0}}.k2{animation:k2 18.2s step-end infinite}@keyframes k3{0%{opacity:0}3.40%{opacity:1}96.77%{opacity:0}100%{opacity:0}}.k3{animation:k3 18.2s step-end infinite}@keyframes k4{0%{opacity:0}3.70%{opacity:1}96.60%{opacity:0}100%{opacity:0}}.k4{animation:k4 18.2s step-end infinite}@keyframes k6{0%{opacity:0}4.30%{opacity:1}96.27%{opacity:0}100%{opacity:0}}.k6{animation:k6 18.2s step-end infinite}@keyframes k8{0%{opacity:0}4.90%{opacity:1}48.90%{opacity:0}51.95%{opacity:1}95.95%{opacity:0}100%{opacity:0}}.k8{animation:k8 18.2s step-end infinite}@keyframes k9{0%{opacity:0}5.21%{opacity:1}48.74%{opacity:0}52.25%{opacity:1}95.78%{opacity:0}100%{opacity:0}}.k9{animation:k9 18.2s step-end infinite}@keyframes k10{0%{opacity:0}5.51%{opacity:1}48.58%{opacity:0}52.55%{opacity:1}95.62%{opacity:0}100%{opacity:0}}.k10{animation:k10 18.2s step-end infinite}@keyframes k11{0%{opacity:0}5.81%{opacity:1}48.41%{opacity:0}52.85%{opacity:1}95.45%{opacity:0}100%{opacity:0}}.k11{animation:k11 18.2s step-end infinite}@keyframes k12{0%{opacity:0}6.11%{opacity:1}48.25%{opacity:0}53.15%{opacity:1}95.29%{opacity:0}100%{opacity:0}}.k12{animation:k12 18.2s step-end infinite}@keyframes k13{0%{opacity:0}6.41%{opacity:1}48.08%{opacity:0}53.45%{opacity:1}95.12%{opacity:0}100%{opacity:0}}.k13{animation:k13 18.2s step-end infinite}@keyframes k14{0%{opacity:0}6.71%{opacity:1}47.92%{opacity:0}53.75%{opacity:1}94.96%{opacity:0}100%{opacity:0}}.k14{animation:k14 18.2s step-end infinite}@keyframes k15{0%{opacity:0}7.01%{opacity:1}47.75%{opacity:0}54.05%{opacity:1}94.79%{opacity:0}100%{opacity:0}}.k15{animation:k15 18.2s step-end infinite}@keyframes k17{0%{opacity:0}7.62%{opacity:1}47.42%{opacity:0}54.66%{opacity:1}94.47%{opacity:0}100%{opacity:0}}.k17{animation:k17 18.2s step-end infinite}@keyframes k18{0%{opacity:0}7.92%{opacity:1}47.26%{opacity:0}54.96%{opacity:1}94.30%{opacity:0}100%{opacity:0}}.k18{animation:k18 18.2s step-end infinite}@keyframes k19{0%{opacity:0}8.22%{opacity:1}47.10%{opacity:0}55.26%{opacity:1}94.14%{opacity:0}100%{opacity:0}}.k19{animation:k19 18.2s step-end infinite}@keyframes k21{0%{opacity:0}8.82%{opacity:1}46.77%{opacity:0}55.86%{opacity:1}93.81%{opacity:0}100%{opacity:0}}.k21{animation:k21 18.2s step-end infinite}@keyframes k22{0%{opacity:0}9.12%{opacity:1}46.60%{opacity:0}56.16%{opacity:1}93.64%{opacity:0}100%{opacity:0}}.k22{animation:k22 18.2s step-end infinite}@keyframes k23{0%{opacity:0}9.42%{opacity:1}46.44%{opacity:0}56.47%{opacity:1}93.48%{opacity:0}100%{opacity:0}}.k23{animation:k23 18.2s step-end infinite}@keyframes k25{0%{opacity:0}10.03%{opacity:1}46.11%{opacity:0}57.07%{opacity:1}93.15%{opacity:0}100%{opacity:0}}.k25{animation:k25 18.2s step-end infinite}@keyframes k26{0%{opacity:0}10.33%{opacity:1}45.95%{opacity:0}57.37%{opacity:1}92.99%{opacity:0}100%{opacity:0}}.k26{animation:k26 18.2s step-end infinite}@keyframes k27{0%{opacity:0}10.63%{opacity:1}45.78%{opacity:0}57.67%{opacity:1}92.82%{opacity:0}100%{opacity:0}}.k27{animation:k27 18.2s step-end infinite}@keyframes k28{0%{opacity:0}10.93%{opacity:1}45.62%{opacity:0}57.97%{opacity:1}92.66%{opacity:0}100%{opacity:0}}.k28{animation:k28 18.2s step-end infinite}@keyframes pen{0%{transform:translateX(-233.7px)}2.19%{transform:translateX(-233.7px);animation-timing-function:steps(29)}10.93%{transform:translateX(0.0px)}45.45%{transform:translateX(0.0px);animation-timing-function:steps(21)}48.90%{transform:translateX(-169.3px)}51.64%{transform:translateX(-169.3px);animation-timing-function:steps(21)}57.97%{transform:translateX(0.0px)}92.49%{transform:translateX(0.0px);animation-timing-function:steps(29)}97.26%{transform:translateX(-233.7px)}100%{transform:translateX(-233.7px)}}.pen{animation:pen 18.2s infinite}@keyframes busy{0%{opacity:0}2.19%{opacity:1}10.93%{opacity:0}45.45%{opacity:1}48.90%{opacity:0}51.64%{opacity:1}57.97%{opacity:0}92.49%{opacity:1}97.26%{opacity:0}100%{opacity:0}}.busy{opacity:0;animation:busy 18.2s step-end infinite}@keyframes caret{50%{opacity:0}}.caret{animation:caret 1.1s steps(1) infinite}@keyframes grow{from{transform:scaleX(0)}}.grow{transform-origin:26px 0;animation:grow 1.4s .5s ease-out backwards}
 @media (prefers-color-scheme:light){.ui [fill="#08090c"]{fill:#ffffff}.ui [fill="#f2f5f9"]{fill:#1f2328}.ui [fill="#98a2b3"]{fill:#59636e}.ui [stroke="#232833"]{stroke:#d1d9e0}.ui [fill="#a78bfa"]{fill:#6d3fd4}}
+
+@keyframes rise-en{from{opacity:0;transform:translateY(10px)}}.rise-en{animation:rise-en .7s ease-out backwards}@keyframes k0-en{0%{opacity:0}2.03%{opacity:1}97.77%{opacity:0}100%{opacity:0}}.k0-en{animation:k0-en 22.4s step-end infinite}@keyframes k1-en{0%{opacity:0}2.27%{opacity:1}97.64%{opacity:0}100%{opacity:0}}.k1-en{animation:k1-en 22.4s step-end infinite}@keyframes k2-en{0%{opacity:0}2.52%{opacity:1}97.50%{opacity:0}100%{opacity:0}}.k2-en{animation:k2-en 22.4s step-end infinite}@keyframes k3-en{0%{opacity:0}2.77%{opacity:1}97.37%{opacity:0}100%{opacity:0}}.k3-en{animation:k3-en 22.4s step-end infinite}@keyframes k4-en{0%{opacity:0}3.01%{opacity:1}97.23%{opacity:0}100%{opacity:0}}.k4-en{animation:k4-en 22.4s step-end infinite}@keyframes k6-en{0%{opacity:0}3.50%{opacity:1}96.97%{opacity:0}100%{opacity:0}}.k6-en{animation:k6-en 22.4s step-end infinite}@keyframes k8-en{0%{opacity:0}3.99%{opacity:1}49.11%{opacity:0}51.58%{opacity:1}96.70%{opacity:0}100%{opacity:0}}.k8-en{animation:k8-en 22.4s step-end infinite}@keyframes k9-en{0%{opacity:0}4.24%{opacity:1}48.97%{opacity:0}51.83%{opacity:1}96.57%{opacity:0}100%{opacity:0}}.k9-en{animation:k9-en 22.4s step-end infinite}@keyframes k10-en{0%{opacity:0}4.48%{opacity:1}48.84%{opacity:0}52.07%{opacity:1}96.43%{opacity:0}100%{opacity:0}}.k10-en{animation:k10-en 22.4s step-end infinite}@keyframes k11-en{0%{opacity:0}4.73%{opacity:1}48.71%{opacity:0}52.32%{opacity:1}96.30%{opacity:0}100%{opacity:0}}.k11-en{animation:k11-en 22.4s step-end infinite}@keyframes k12-en{0%{opacity:0}4.97%{opacity:1}48.57%{opacity:0}52.56%{opacity:1}96.16%{opacity:0}100%{opacity:0}}.k12-en{animation:k12-en 22.4s step-end infinite}@keyframes k14-en{0%{opacity:0}5.46%{opacity:1}48.31%{opacity:0}53.06%{opacity:1}95.90%{opacity:0}100%{opacity:0}}.k14-en{animation:k14-en 22.4s step-end infinite}@keyframes k15-en{0%{opacity:0}5.71%{opacity:1}48.17%{opacity:0}53.30%{opacity:1}95.76%{opacity:0}100%{opacity:0}}.k15-en{animation:k15-en 22.4s step-end infinite}@keyframes k16-en{0%{opacity:0}5.95%{opacity:1}48.04%{opacity:0}53.55%{opacity:1}95.63%{opacity:0}100%{opacity:0}}.k16-en{animation:k16-en 22.4s step-end infinite}@keyframes k17-en{0%{opacity:0}6.20%{opacity:1}47.90%{opacity:0}53.79%{opacity:1}95.50%{opacity:0}100%{opacity:0}}.k17-en{animation:k17-en 22.4s step-end infinite}@keyframes k18-en{0%{opacity:0}6.45%{opacity:1}47.77%{opacity:0}54.04%{opacity:1}95.36%{opacity:0}100%{opacity:0}}.k18-en{animation:k18-en 22.4s step-end infinite}@keyframes k19-en{0%{opacity:0}6.69%{opacity:1}47.64%{opacity:0}54.28%{opacity:1}95.23%{opacity:0}100%{opacity:0}}.k19-en{animation:k19-en 22.4s step-end infinite}@keyframes k20-en{0%{opacity:0}6.94%{opacity:1}47.50%{opacity:0}54.53%{opacity:1}95.09%{opacity:0}100%{opacity:0}}.k20-en{animation:k20-en 22.4s step-end infinite}@keyframes k22-en{0%{opacity:0}7.43%{opacity:1}47.23%{opacity:0}55.02%{opacity:1}94.83%{opacity:0}100%{opacity:0}}.k22-en{animation:k22-en 22.4s step-end infinite}@keyframes k23-en{0%{opacity:0}7.67%{opacity:1}47.10%{opacity:0}55.26%{opacity:1}94.69%{opacity:0}100%{opacity:0}}.k23-en{animation:k23-en 22.4s step-end infinite}@keyframes k24-en{0%{opacity:0}7.92%{opacity:1}46.97%{opacity:0}55.51%{opacity:1}94.56%{opacity:0}100%{opacity:0}}.k24-en{animation:k24-en 22.4s step-end infinite}@keyframes k26-en{0%{opacity:0}8.41%{opacity:1}46.70%{opacity:0}56.00%{opacity:1}94.29%{opacity:0}100%{opacity:0}}.k26-en{animation:k26-en 22.4s step-end infinite}@keyframes k27-en{0%{opacity:0}8.65%{opacity:1}46.57%{opacity:0}56.24%{opacity:1}94.16%{opacity:0}100%{opacity:0}}.k27-en{animation:k27-en 22.4s step-end infinite}@keyframes k28-en{0%{opacity:0}8.90%{opacity:1}46.43%{opacity:0}56.49%{opacity:1}94.02%{opacity:0}100%{opacity:0}}.k28-en{animation:k28-en 22.4s step-end infinite}@keyframes k29-en{0%{opacity:0}9.14%{opacity:1}46.30%{opacity:0}56.74%{opacity:1}93.89%{opacity:0}100%{opacity:0}}.k29-en{animation:k29-en 22.4s step-end infinite}@keyframes pen-en{0%{transform:translateX(-241.8px)}1.78%{transform:translateX(-241.8px);animation-timing-function:steps(30)}9.14%{transform:translateX(0.0px)}46.16%{transform:translateX(0.0px);animation-timing-function:steps(22)}49.11%{transform:translateX(-177.3px)}51.34%{transform:translateX(-177.3px);animation-timing-function:steps(22)}56.74%{transform:translateX(0.0px)}93.76%{transform:translateX(0.0px);animation-timing-function:steps(30)}97.77%{transform:translateX(-241.8px)}100%{transform:translateX(-241.8px)}}.pen-en{animation:pen-en 22.4s infinite}@keyframes busy-en{0%{opacity:0}1.78%{opacity:1}9.14%{opacity:0}46.16%{opacity:1}49.11%{opacity:0}51.34%{opacity:1}56.74%{opacity:0}93.76%{opacity:1}97.77%{opacity:0}100%{opacity:0}}.busy-en{opacity:0;animation:busy-en 22.4s step-end infinite}@keyframes caret-en{50%{opacity:0}}.caret-en{animation:caret-en 1.1s steps(1) infinite}@keyframes grow-en{from{transform:scaleX(0)}}.grow-en{transform-origin:26px 0;animation:grow-en 1.4s .5s ease-out backwards}
+@media (prefers-color-scheme:light){.ui [fill="#08090c"]{fill:#ffffff}.ui [fill="#f2f5f9"]{fill:#1f2328}.ui [fill="#98a2b3"]{fill:#59636e}.ui [stroke="#232833"]{stroke:#d1d9e0}.ui [fill="#a78bfa"]{fill:#6d3fd4}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <g class="ui">
 <rect x=".5" y=".5" width="419" height="522.45" rx="10" fill="#08090c" stroke="#232833"/>
+<switch>
+<g systemLanguage="es">
 <text class="key k0" x="26.0" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">L</text>
 <text class="key k1" x="34.1" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">o</text>
 <text class="key k2" x="42.1" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">c</text>
@@ -47,6 +52,91 @@ svg{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
 <circle cx="214.0" cy="476.45" r="4" fill="#663399"/><text x="224" y="480.45" font-size="12" fill="#98a2b3">CSS 8 %</text>
 <circle cx="30.0" cy="496.45" r="4" fill="#e34c26"/><text x="40" y="500.45" font-size="12" fill="#98a2b3">HTML 4 %</text>
 <circle cx="214.0" cy="496.45" r="4" fill="#4b5563"/><text x="224" y="500.45" font-size="12" fill="#98a2b3">Otros 2 %</text>
+</g>
+<g systemLanguage="en">
+<text class="key k0-en" x="26.0" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">L</text>
+<text class="key k1-en" x="34.1" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">o</text>
+<text class="key k2-en" x="42.1" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">c</text>
+<text class="key k3-en" x="50.2" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">a</text>
+<text class="key k4-en" x="58.2" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">l</text>
+<text class="key k6-en" x="74.4" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">·</text>
+<text class="key k8-en" x="90.5" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">w</text>
+<text class="key k9-en" x="98.5" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">o</text>
+<text class="key k10-en" x="106.6" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">r</text>
+<text class="key k11-en" x="114.7" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">k</text>
+<text class="key k12-en" x="122.7" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">s</text>
+<text class="key k14-en" x="138.8" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">w</text>
+<text class="key k15-en" x="146.9" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">i</text>
+<text class="key k16-en" x="155.0" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">t</text>
+<text class="key k17-en" x="163.0" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">h</text>
+<text class="key k18-en" x="171.1" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">o</text>
+<text class="key k19-en" x="179.1" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">u</text>
+<text class="key k20-en" x="187.2" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">t</text>
+<text class="key k22-en" x="203.3" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">A</text>
+<text class="key k23-en" x="211.4" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">P</text>
+<text class="key k24-en" x="219.4" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">I</text>
+<text class="key k26-en" x="235.6" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">k</text>
+<text class="key k27-en" x="243.6" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">e</text>
+<text class="key k28-en" x="251.7" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">y</text>
+<text class="key k29-en" x="259.7" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">s</text>
+<g class="pen-en"><rect class="caret-en" x="271.8" y="47" width="7" height="14" fill="#a78bfa"/><rect class="busy-en" x="271.8" y="47" width="7" height="14" fill="#a78bfa"/></g>
+<text x="26" y="100" font-size="28" fill="#f2f5f9" class="rise-en" font-weight="700">ContextReel</text>
+<g class="rise-en" style="animation-delay:300ms"><text x="26" y="136.65" font-size="17" fill="#98a2b3">Write the context once and the studio</text></g>
+<g class="rise-en" style="animation-delay:460ms"><text x="26" y="161.3" font-size="17" fill="#98a2b3">makes the script, voice, subtitles and</text></g>
+<g class="rise-en" style="animation-delay:620ms"><text x="26" y="185.95" font-size="17" fill="#98a2b3">final render.</text></g>
+<g class="grow-en">
+<rect x="26.0" y="455.45" width="313.7" height="5" fill="#f1e05a"/>
+<rect x="339.7" y="455.45" width="30.7" height="5" fill="#663399"/>
+<rect x="370.4" y="455.45" width="15.3" height="5" fill="#e34c26"/>
+<rect x="385.7" y="455.45" width="8.3" height="5" fill="#4b5563"/>
+</g>
+<circle cx="30.0" cy="476.45" r="4" fill="#f1e05a"/><text x="40" y="480.45" font-size="12" fill="#98a2b3">JavaScript 85 %</text>
+<circle cx="214.0" cy="476.45" r="4" fill="#663399"/><text x="224" y="480.45" font-size="12" fill="#98a2b3">CSS 8 %</text>
+<circle cx="30.0" cy="496.45" r="4" fill="#e34c26"/><text x="40" y="500.45" font-size="12" fill="#98a2b3">HTML 4 %</text>
+<circle cx="214.0" cy="496.45" r="4" fill="#4b5563"/><text x="224" y="500.45" font-size="12" fill="#98a2b3">Other 2 %</text>
+</g>
+<g>
+<text class="key k0" x="26.0" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">L</text>
+<text class="key k1" x="34.1" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">o</text>
+<text class="key k2" x="42.1" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">c</text>
+<text class="key k3" x="50.2" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">a</text>
+<text class="key k4" x="58.2" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">l</text>
+<text class="key k6" x="74.4" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">·</text>
+<text class="key k8" x="90.5" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">f</text>
+<text class="key k9" x="98.5" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">u</text>
+<text class="key k10" x="106.6" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">n</text>
+<text class="key k11" x="114.7" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">c</text>
+<text class="key k12" x="122.7" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">i</text>
+<text class="key k13" x="130.8" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">o</text>
+<text class="key k14" x="138.8" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">n</text>
+<text class="key k15" x="146.9" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">a</text>
+<text class="key k17" x="163.0" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">s</text>
+<text class="key k18" x="171.1" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">i</text>
+<text class="key k19" x="179.1" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">n</text>
+<text class="key k21" x="195.3" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">A</text>
+<text class="key k22" x="203.3" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">P</text>
+<text class="key k23" x="211.4" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">I</text>
+<text class="key k25" x="227.5" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">k</text>
+<text class="key k26" x="235.6" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">e</text>
+<text class="key k27" x="243.6" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">y</text>
+<text class="key k28" x="251.7" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">s</text>
+<g class="pen"><rect class="caret" x="263.7" y="47" width="7" height="14" fill="#a78bfa"/><rect class="busy" x="263.7" y="47" width="7" height="14" fill="#a78bfa"/></g>
+<text x="26" y="100" font-size="28" fill="#f2f5f9" class="rise" font-weight="700">ContextReel</text>
+<g class="rise" style="animation-delay:300ms"><text x="26" y="136.65" font-size="17" fill="#98a2b3">Escribes el contexto una sola vez y el</text></g>
+<g class="rise" style="animation-delay:460ms"><text x="26" y="161.3" font-size="17" fill="#98a2b3">estudio hace el guion, la voz, los</text></g>
+<g class="rise" style="animation-delay:620ms"><text x="26" y="185.95" font-size="17" fill="#98a2b3">subtítulos y el render.</text></g>
+<g class="grow">
+<rect x="26.0" y="455.45" width="313.7" height="5" fill="#f1e05a"/>
+<rect x="339.7" y="455.45" width="30.7" height="5" fill="#663399"/>
+<rect x="370.4" y="455.45" width="15.3" height="5" fill="#e34c26"/>
+<rect x="385.7" y="455.45" width="8.3" height="5" fill="#4b5563"/>
+</g>
+<circle cx="30.0" cy="476.45" r="4" fill="#f1e05a"/><text x="40" y="480.45" font-size="12" fill="#98a2b3">JavaScript 85 %</text>
+<circle cx="214.0" cy="476.45" r="4" fill="#663399"/><text x="224" y="480.45" font-size="12" fill="#98a2b3">CSS 8 %</text>
+<circle cx="30.0" cy="496.45" r="4" fill="#e34c26"/><text x="40" y="500.45" font-size="12" fill="#98a2b3">HTML 4 %</text>
+<circle cx="214.0" cy="496.45" r="4" fill="#4b5563"/><text x="224" y="500.45" font-size="12" fill="#98a2b3">Otros 2 %</text>
+</g>
+</switch>
 </g>
 <svg x="57" y="199.95" width="306" height="230" viewBox="0 0 360 270">
 <style>

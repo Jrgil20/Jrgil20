@@ -19,6 +19,17 @@ IGNORED = {"HTML", "CSS", "SCSS", "Jupyter Notebook"}
 # Forks de hackathon o en equipo con trabajo propio sustancial. El resto de los forks no cuenta.
 OWN_FORKS = {"mus3o", "live-presenter", "Root", "stack-up"}
 TOP = 6
+# El navegador de quien mira elige el idioma. El español va delante: Chrome muestra el primero que la persona entienda.
+TEXTS = {
+    "es": {
+        "year": "Último año en GitHub", "contributions": "Contribuciones", "repos": "Repositorios públicos activos", "languages": "Lenguajes",
+        "other": "Otros", "footer": "Actualizado el {:%d/%m/%Y} · Lenguajes: repositorios activos, sin HTML, CSS ni cuadernos",
+    },
+    "en": {
+        "year": "Last year on GitHub", "contributions": "Contributions", "repos": "Active public repositories", "languages": "Languages",
+        "other": "Other", "footer": "Updated {:%Y-%m-%d} · Languages: active repositories, without HTML, CSS or notebooks",
+    },
+}
 # Oscuro de base, por si el visor no entiende la consulta; en claro cambian solo los colores.
 STYLE = (
     "text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;font-size:14px;fill:#e6edf3}"
@@ -77,7 +88,7 @@ def load(token):
 
 
 def top_languages(repos):
-    """Porcentaje por bytes en los repositorios activos; lo que no entra en el top va a «Otros»."""
+    """Porcentaje por bytes en los repositorios activos; lo que no entra en el top va aparte, sin nombre."""
     sizes, colors = {}, {}
     for repo in repos:
         if repo["isArchived"] or (repo["isFork"] and repo["name"] not in OWN_FORKS):
@@ -94,35 +105,37 @@ def top_languages(repos):
     result = [(name, 100 * size / total, colors[name]) for name, size in ranked[:TOP]]
     rest = 100 - sum(share for _, share, _ in result)
     if rest >= 0.05:
-        result.append(("Otros", rest, "#6e7681"))
+        result.append((None, rest, "#6e7681"))
     return result
 
 
-def thousands(number):
-    return f"{number:,}".replace(",", ".")
+def written(number, lang, decimals=0):
+    text = f"{number:,.{decimals}f}"
+    return text if lang == "en" else text.translate(str.maketrans(",.", ".,"))
 
 
-def stats_panel(contributions, repos):
+def stats_panel(contributions, repos, lang):
+    words = TEXTS[lang]
     active = sum(not repo["isArchived"] and not repo["isFork"] for repo in repos)
     rows = [
-        ("Contribuciones", contributions["contributionCalendar"]["totalContributions"]),
+        (words["contributions"], contributions["contributionCalendar"]["totalContributions"]),
         ("Commits", contributions["totalCommitContributions"]),
         ("Pull requests", contributions["totalPullRequestContributions"]),
-        ("Repositorios públicos activos", active),
+        (words["repos"], active),
     ]
-    parts = ['<text class="t" y="14">Último año en GitHub</text>']
+    parts = [f'<text class="t" y="14">{words["year"]}</text>']
     for i, (label, value) in enumerate(rows):
         top = 48 + i * 27
         parts.append(f'<text y="{top}">{escape(label)}</text>')
-        parts.append(f'<text class="n" x="372" y="{top}" text-anchor="end">{thousands(value)}</text>')
+        parts.append(f'<text class="n" x="372" y="{top}" text-anchor="end">{written(value, lang)}</text>')
     return "\n".join(parts)
 
 
-def languages_panel(languages):
+def languages_panel(languages, lang):
     parts = [
-        '<text class="t" y="14">Lenguajes</text>',
-        '<clipPath id="b"><rect y="30" width="372" height="10" rx="5"/></clipPath>',
-        '<g clip-path="url(#b)">',
+        f'<text class="t" y="14">{TEXTS[lang]["languages"]}</text>',
+        f'<clipPath id="b-{lang}"><rect y="30" width="372" height="10" rx="5"/></clipPath>',
+        f'<g clip-path="url(#b-{lang})">',
     ]
     x = 0.0
     for _, share, color in languages:
@@ -132,32 +145,39 @@ def languages_panel(languages):
     parts.append("</g>")
     for i, (name, share, color) in enumerate(languages):
         left, top = (i % 2) * 196, 66 + (i // 2) * 24
-        percent = f"{share:.1f}".replace(".", ",")
+        percent = written(share, lang, 1) + (" %" if lang == "es" else "%")
         parts.append(f'<circle cx="{left + 5}" cy="{top - 5}" r="5" fill="{escape(color)}"/>')
-        parts.append(f'<text x="{left + 18}" y="{top}">{escape(name)} {percent} %</text>')
+        parts.append(f'<text x="{left + 18}" y="{top}">{escape(name or TEXTS[lang]["other"])} {percent}</text>')
     return "\n".join(parts)
 
 
-def card(stats, languages, today, stacked):
+def content(stats, languages, today, lang, stacked):
     """Un solo panel: lado a lado en escritorio, apilado en el teléfono."""
-    width, height = (420, 400) if stacked else (840, 204)
+    height = 400 if stacked else 204
     second = "translate(24 196)" if stacked else "translate(444 24)"
-    footer = f"Actualizado el {today} · Lenguajes: repositorios activos, sin HTML, CSS ni cuadernos"
+    footer = TEXTS[lang]["footer"].format(today)
     lines = footer.split(" · ") if stacked else [footer]
     foot = "\n".join(
         f'<text class="f" x="24" y="{height - 18 - 15 * (len(lines) - 1 - i)}">{escape(line)}</text>'
         for i, line in enumerate(lines)
     )
+    return f'<g transform="translate(24 24)">\n{stats}\n</g>\n<g transform="{second}">\n{languages}\n</g>\n{foot}'
+
+
+def card(contributions, repos, today, stacked):
+    width, height = (420, 400) if stacked else (840, 204)
+    languages = top_languages(repos)
+    drawn = {lang: content(stats_panel(contributions, repos, lang), languages_panel(languages, lang), today, lang, stacked) for lang in TEXTS}
+    options = [f'<g systemLanguage="{lang}">\n{body}\n</g>' for lang, body in drawn.items()]
+    # Con otro idioma, o si el visor no entiende la condición, queda el del README.
+    options.append(f"<g>\n{drawn['es']}\n</g>")
+    body = "\n".join(options)
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="Actividad y lenguajes de {USER} en GitHub">
 <style>{STYLE}</style>
 <rect class="c" x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="8"/>
-<g transform="translate(24 24)">
-{stats}
-</g>
-<g transform="{second}">
-{languages}
-</g>
-{foot}
+<switch>
+{body}
+</switch>
 </svg>
 """
 
@@ -167,12 +187,11 @@ def main():
     if not token:
         sys.exit("Falta GITHUB_TOKEN")
     contributions, repos = load(token)
-    today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-4))).strftime("%d/%m/%Y")
-    panels = stats_panel(contributions, repos), languages_panel(top_languages(repos))
+    today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-4)))
     # Se arman las dos antes de escribir: o se actualizan juntas o ninguna.
     cards = {
-        "stats.svg": card(*panels, today, stacked=False),
-        "stats-mobile.svg": card(*panels, today, stacked=True),
+        "stats.svg": card(contributions, repos, today, stacked=False),
+        "stats-mobile.svg": card(contributions, repos, today, stacked=True),
     }
     OUT.mkdir(exist_ok=True)
     for name, svg in cards.items():

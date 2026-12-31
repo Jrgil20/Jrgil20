@@ -19,6 +19,12 @@ IGNORED = {"HTML", "CSS", "SCSS", "Jupyter Notebook"}
 # Forks de hackathon o en equipo con trabajo propio sustancial. El resto de los forks no cuenta.
 OWN_FORKS = {"mus3o", "live-presenter", "Root", "stack-up"}
 TOP = 6
+# Oscuro de base, por si el visor no entiende la consulta; en claro cambian solo los colores.
+STYLE = (
+    "text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;font-size:14px;fill:#e6edf3}"
+    ".t{font-size:17px;font-weight:600;fill:#b392f0}.n{font-weight:600}.f{font-size:11px;fill:#8b949e}.c{fill:#0d1117}"
+    "@media (prefers-color-scheme:light){text{fill:#1f2328}.t{fill:#6f42c1}.f{fill:#59636e}.c{fill:#fff;stroke:#d1d9e0}}"
+)
 
 QUERY = """
 query($login: String!, $after: String) {
@@ -143,8 +149,8 @@ def card(stats, languages, today, stacked):
         for i, line in enumerate(lines)
     )
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="Actividad y lenguajes de {USER} en GitHub">
-<style>text{{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;font-size:14px;fill:#e6edf3}}.t{{font-size:17px;font-weight:600;fill:#b392f0}}.n{{font-weight:600}}.f{{font-size:11px;fill:#8b949e}}</style>
-<rect width="{width}" height="{height}" rx="8" fill="#0d1117"/>
+<style>{STYLE}</style>
+<rect class="c" x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="8"/>
 <g transform="translate(24 24)">
 {stats}
 </g>

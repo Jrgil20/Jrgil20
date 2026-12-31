@@ -1,0 +1,31 @@
+name: stats
+
+# Regenera las tarjetas del README cada lunes. Si falla, quedan las de la semana anterior.
+on:
+  schedule:
+    - cron: "23 10 * * 1"   # lunes, 06:23 en Caracas
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: stats
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Generar tarjetas
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/stats.py
+      - name: Guardar si cambiaron
+        run: |
+          git add assets/stats.svg assets/stats-mobile.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(stats): actualiza las tarjetas del perfil"
+          git push

@@ -3,12 +3,12 @@
   "lang": "es",
   "accent": "blue",
   "motif": "blueprint",
-  "title": "Jesús Gil",
+  "title": "Jr. Gil",
   "tagline": {
     "text": "Backend & AI Systems"
   },
   "badge": {
-    "text": "@Jrgil20 · Caracas, Venezuela"
+    "text": "Jesus Gil · @Jrgil20 · Caracas, Venezuela"
   },
   "cover": {
     "for": "repo",

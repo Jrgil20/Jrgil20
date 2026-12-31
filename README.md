@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/perfil/hero-mobile.svg" />
-  <img src="./assets/perfil/hero.svg" width="784" alt="Jr. Gil, Jesus Gil (@Jrgil20): Backend & Applied AI, Ingeniero de Software, Caracas, Venezuela" />
+  <img src="./assets/perfil/hero.svg" width="784" alt="Jesus Gil, Jr. Gil (@Jrgil20): Backend & Applied AI, Ingeniero de Software, Caracas, Venezuela" />
 </picture>
 
 <p align="center">

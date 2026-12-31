@@ -3,12 +3,12 @@
   "lang": "es",
   "accent": "blue",
   "motif": "blueprint",
-  "title": "Jr. Gil",
+  "title": "Jesus Gil",
   "tagline": {
     "text": "Backend & Applied AI"
   },
   "badge": {
-    "text": "Jesus Gil · @Jrgil20 · Caracas, Venezuela"
+    "text": "Jr. Gil · @Jrgil20 · Caracas, Venezuela"
   },
   "cover": {
     "for": "repo",

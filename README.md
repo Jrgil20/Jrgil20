@@ -43,8 +43,6 @@
 
 </div>
 
-**mus3o ganó el primer lugar de 22 equipos en Platanus Hack 26.** Lo hicimos entre cinco; me encargué de la arquitectura, el backend y la optimización de IA. [Pruébalo en vivo](https://mus3o.onrender.com/).
-
 ### Productos web en NodoSapien
 
 Para estudiantes, y se usan desde el navegador: [abrir GapTo10](https://nodosapien.github.io/gapto10-cfpp/) · [abrir PerspectivaHoraria](https://nodosapien.github.io/PerspectivaHoraria/)

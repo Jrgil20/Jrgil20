@@ -24,6 +24,39 @@
 
 Soy **Ingeniero de Software** enfocado en **backend y sistemas de IA**. Curso la tesis de **Ingeniería Informática en la UCAB** y trabajo en backend en producción para clientes de EE. UU.
 
+## 🚀 Proyectos
+
+<p align="center"><sub>Cada portada abre su repositorio</sub></p>
+
+<a href="https://github.com/Jrgil20/dev-ai-toolkit">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Jrgil20/dev-ai-toolkit/main/assets/readme/hero-mobile.svg" />
+    <img src="https://raw.githubusercontent.com/Jrgil20/dev-ai-toolkit/main/assets/readme/hero.svg" width="100%" alt="dev-ai-toolkit: skills y subagentes compartidos entre herramientas de IA" />
+  </picture>
+</a>
+
+<div align="center">
+
+<a href="https://github.com/Jrgil20/mus3o"><img src="https://raw.githubusercontent.com/Jrgil20/mus3o/main/assets/readme/hero-mobile.svg" width="390" align="top" alt="mus3o: convierte tus apuntes en un museo 3D" /></a>
+<a href="https://github.com/Jrgil20/edge-clean-copilot"><img src="https://raw.githubusercontent.com/Jrgil20/edge-clean-copilot/main/assets/readme/hero-mobile.svg" width="390" align="top" alt="Edge Clean Copilot: modelo pequeño que refactoriza TypeScript sin conexión" /></a>
+<a href="https://github.com/Jrgil20/contextreel"><img src="https://raw.githubusercontent.com/Jrgil20/contextreel/main/assets/readme/hero-mobile.svg" width="390" align="top" alt="ContextReel: de un texto a un video con voz y subtítulos" /></a>
+<a href="https://github.com/NRC25783-G4-ArrowMaze/arrowmaze-game"><img src="./assets/arrowmaze/hero-mobile.svg" width="390" align="top" alt="Arrow Maze: juego de puzzle con flechas sobre un tablero de nodos conectados" /></a>
+
+</div>
+
+**mus3o ganó el primer lugar de 22 equipos en Platanus Hack 26.** Lo hicimos entre cinco; me encargué de la arquitectura, el backend y la optimización de IA. [Pruébalo en vivo](https://mus3o.onrender.com/).
+
+### Productos web en NodoSapien
+
+Para estudiantes, y se usan desde el navegador: [abrir GapTo10](https://nodosapien.github.io/gapto10-cfpp/) · [abrir PerspectivaHoraria](https://nodosapien.github.io/PerspectivaHoraria/)
+
+<div align="center">
+
+<a href="https://github.com/NodoSapien/gapto10-cfpp"><img src="https://raw.githubusercontent.com/NodoSapien/gapto10-cfpp/main/assets/readme/hero-mobile.svg" width="390" align="top" alt="GapTo10: qué notas te faltan para aprobar cada materia" /></a>
+<a href="https://github.com/NodoSapien/PerspectivaHoraria"><img src="https://raw.githubusercontent.com/NodoSapien/PerspectivaHoraria/main/assets/readme/hero-mobile.svg" width="390" align="top" alt="PerspectivaHoraria: arma tu horario universitario" /></a>
+
+</div>
+
 ## 🛠️ Stack
 
 <p align="center"><sub>💡 Click en los iconos para explorar repos por tecnología (o su sitio oficial)</sub></p>

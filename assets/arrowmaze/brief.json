@@ -1,0 +1,24 @@
+{
+  "repo": "NRC25783-G4-ArrowMaze/arrowmaze-game",
+  "lang": "es",
+  "accent": "blue",
+  "motif": "blueprint",
+  "title": "Arrow Maze",
+  "tagline": {
+    "text": "Juego de puzzle: diriges flechas por un tablero de nodos conectados.",
+    "evidence": {
+      "file": "README.md",
+      "quote": "es un juego de puzzle donde el jugador coloca y dirige flechas sobre un tablero representado como un grafo pasivo de nodos conectados por puertos"
+    }
+  },
+  "badge": {
+    "text": "Clean Architecture en 4 capas",
+    "evidence": {
+      "file": "README.md",
+      "quote": "El proyecto sigue **Clean Architecture** en 4 capas"
+    }
+  },
+  "scenes": [
+    "hero"
+  ]
+}

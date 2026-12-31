@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="204" viewBox="0 0 840 204" role="img" aria-label="Actividad y lenguajes de Jrgil20 en GitHub">
+<style>text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;font-size:14px;fill:#e6edf3}.t{font-size:17px;font-weight:600;fill:#b392f0}.n{font-weight:600}.f{font-size:11px;fill:#8b949e}</style>
+<rect width="840" height="204" rx="8" fill="#0d1117"/>
+<g transform="translate(24 24)">
+<text class="t" y="14">Último año en GitHub</text>
+<text y="48">Contribuciones</text>
+<text class="n" x="372" y="48" text-anchor="end">3.186</text>
+<text y="75">Commits</text>
+<text class="n" x="372" y="75" text-anchor="end">2.303</text>
+<text y="102">Pull requests</text>
+<text class="n" x="372" y="102" text-anchor="end">420</text>
+<text y="129">Repositorios públicos activos</text>
+<text class="n" x="372" y="129" text-anchor="end">33</text>
+</g>
+<g transform="translate(444 24)">
+<text class="t" y="14">Lenguajes</text>
+<clipPath id="b"><rect y="30" width="372" height="10" rx="5"/></clipPath>
+<g clip-path="url(#b)">
+<rect x="0.00" y="30" width="202.38" height="10" fill="#3178c6"/>
+<rect x="201.88" y="30" width="107.26" height="10" fill="#3572A5"/>
+<rect x="308.64" y="30" width="27.83" height="10" fill="#f1e05a"/>
+<rect x="335.97" y="30" width="15.21" height="10" fill="#89e051"/>
+<rect x="350.69" y="30" width="11.99" height="10" fill="#00ADD8"/>
+<rect x="362.18" y="30" width="4.82" height="10" fill="#7355dd"/>
+<rect x="366.50" y="30" width="6.00" height="10" fill="#6e7681"/>
+</g>
+<circle cx="5" cy="61" r="5" fill="#3178c6"/>
+<text x="18" y="66">TypeScript 54,3 %</text>
+<circle cx="201" cy="61" r="5" fill="#3572A5"/>
+<text x="214" y="66">Python 28,7 %</text>
+<circle cx="5" cy="85" r="5" fill="#f1e05a"/>
+<text x="18" y="90">JavaScript 7,3 %</text>
+<circle cx="201" cy="85" r="5" fill="#89e051"/>
+<text x="214" y="90">Shell 4,0 %</text>
+<circle cx="5" cy="109" r="5" fill="#00ADD8"/>
+<text x="18" y="114">Go 3,1 %</text>
+<circle cx="201" cy="109" r="5" fill="#7355dd"/>
+<text x="214" y="114">C# 1,2 %</text>
+<circle cx="5" cy="133" r="5" fill="#6e7681"/>
+<text x="18" y="138">Otros 1,5 %</text>
+</g>
+<text class="f" x="24" y="186">Actualizado el 30/12/2026 · Lenguajes: repositorios activos, sin HTML, CSS ni cuadernos</text>
+</svg>

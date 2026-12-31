@@ -43,8 +43,10 @@ Soy **Ingeniero de Software** enfocado en **backend y sistemas de IA**. Curso la
 ## 📊 GitHub
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=JRgil20&theme=midnight-purple&show_icons=1&hide_border=1" alt="JRgil20's GitHub Stats" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JRgil20&theme=midnight-purple&show_icons=1&hide_border=1&layout=compact" alt="JRgil20's Top Languages" height="160" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/stats-mobile.svg" />
+    <img src="./assets/stats.svg" width="100%" alt="Actividad de Jrgil20 en GitHub durante el último año y lenguajes más usados" />
+  </picture>
 </div>
 
 En comunidad, organizo [eventos tech](https://github.com/Jrgil20?tab=repositories&q=topic%3Acommunity) y compito en [hackathones](https://github.com/Jrgil20?tab=repositories&q=topic%3Ahackathon). Si quieres colaborar o hablar de backend, [IA](https://github.com/Jrgil20?tab=repositories&q=topic%3Allm) o sistemas, escríbeme.

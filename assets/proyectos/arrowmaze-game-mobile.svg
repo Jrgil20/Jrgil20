@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="557.4" viewBox="0 0 420 557.4" role="img" aria-label="Arrow Maze: Juego de puzzle: diriges flechas por un tablero de nodos conectados.">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="523.45" viewBox="0 0 420 523.45" role="img" aria-label="Arrow Maze: Juego de puzzle: diriges flechas por un tablero de nodos conectados.">
 <title>Arrow Maze: Juego de puzzle: diriges flechas por un tablero de nodos conectados.</title>
 <style>
 svg{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
@@ -7,7 +7,7 @@ svg{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <g class="ui">
-<rect x=".5" y=".5" width="419" height="556.4" rx="10" fill="#08090c" stroke="#232833"/>
+<rect x=".5" y=".5" width="419" height="522.45" rx="10" fill="#08090c" stroke="#232833"/>
 <text class="key" style="animation-delay:0ms" x="26.0" y="58" font-size="13.0" fill="#4c8dff" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">C</text>
 <text class="key" style="animation-delay:45ms" x="34.1" y="58" font-size="13.0" fill="#4c8dff" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">l</text>
 <text class="key" style="animation-delay:90ms" x="42.1" y="58" font-size="13.0" fill="#4c8dff" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">e</text>
@@ -34,19 +34,19 @@ svg{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
 <text class="key" style="animation-delay:1215ms" x="243.6" y="58" font-size="13.0" fill="#4c8dff" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">a</text>
 <text class="key" style="animation-delay:1260ms" x="251.7" y="58" font-size="13.0" fill="#4c8dff" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">s</text>
 <rect class="caret" x="263.7" y="47" width="7" height="14" fill="#4c8dff"/>
-<text x="26" y="112" font-size="40" fill="#f2f5f9" class="rise" font-weight="700">Arrow Maze</text>
-<g class="rise" style="animation-delay:300ms"><text x="26" y="147.2" font-size="16" fill="#98a2b3">Juego de puzzle: diriges flechas por un</text></g>
-<g class="rise" style="animation-delay:460ms"><text x="26" y="170.4" font-size="16" fill="#98a2b3">tablero de nodos conectados.</text></g>
+<text x="26" y="100" font-size="28" fill="#f2f5f9" class="rise" font-weight="700">Arrow Maze</text>
+<g class="rise" style="animation-delay:300ms"><text x="26" y="136.65" font-size="17" fill="#98a2b3">Juego de puzzle: diriges flechas por un</text></g>
+<g class="rise" style="animation-delay:460ms"><text x="26" y="161.3" font-size="17" fill="#98a2b3">tablero de nodos conectados.</text></g>
 <g class="grow">
-<rect x="26.0" y="489.4" width="307.9" height="5" fill="#3178c6"/>
-<rect x="333.9" y="489.4" width="53.0" height="5" fill="#7d8696"/>
-<rect x="386.9" y="489.4" width="7.1" height="5" fill="#4b5563"/>
+<rect x="26.0" y="455.45" width="307.9" height="5" fill="#3178c6"/>
+<rect x="333.9" y="455.45" width="53.0" height="5" fill="#7d8696"/>
+<rect x="386.9" y="455.45" width="7.1" height="5" fill="#4b5563"/>
 </g>
-<circle cx="30.0" cy="510.4" r="4" fill="#3178c6"/><text x="40" y="514.4" font-size="12" fill="#98a2b3">TypeScript 84 %</text>
-<circle cx="214.0" cy="510.4" r="4" fill="#7d8696"/><text x="224" y="514.4" font-size="12" fill="#98a2b3">Gherkin 14 %</text>
-<circle cx="30.0" cy="530.4" r="4" fill="#4b5563"/><text x="40" y="534.4" font-size="12" fill="#98a2b3">Otros 2 %</text>
+<circle cx="30.0" cy="476.45" r="4" fill="#3178c6"/><text x="40" y="480.45" font-size="12" fill="#98a2b3">TypeScript 84 %</text>
+<circle cx="214.0" cy="476.45" r="4" fill="#7d8696"/><text x="224" y="480.45" font-size="12" fill="#98a2b3">Gherkin 14 %</text>
+<circle cx="30.0" cy="496.45" r="4" fill="#4b5563"/><text x="40" y="500.45" font-size="12" fill="#98a2b3">Otros 2 %</text>
 </g>
-<svg x="24" y="184.4" width="372" height="279" viewBox="0 0 360 270">
+<svg x="57" y="199.95" width="306" height="230" viewBox="0 0 360 270">
 <style>
 @keyframes art-b{0%,12%{transform:none;opacity:1}32%{transform:translateX(200px);opacity:1}32.1%,92%{transform:translateX(200px);opacity:0}92.1%{transform:none;opacity:0}97%,100%{transform:none;opacity:1}}
 .art-b{animation:art-b 10s ease-in infinite}

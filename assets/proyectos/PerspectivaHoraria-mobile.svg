@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="523.45" viewBox="0 0 420 523.45" role="img" aria-label="PerspectivaHoraria: Arma tu horario universitario arrastrando secciones; los choques se detectan solos.">
+<title>PerspectivaHoraria: Arma tu horario universitario arrastrando secciones; los choques se detectan solos.</title>
+<style>
+svg{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}.rise{animation:rise .7s ease-out backwards}@keyframes key{from{opacity:0}}.key{animation:key 1ms backwards}@keyframes caret{50%{opacity:0}}.caret{animation:caret 1.1s steps(1) infinite}@keyframes grow{from{transform:scaleX(0)}}.grow{transform-origin:26px 0;animation:grow 1.4s .5s ease-out backwards}
+@media (prefers-color-scheme:light){.ui [fill="#08090c"]{fill:#ffffff}.ui [fill="#f2f5f9"]{fill:#1f2328}.ui [fill="#98a2b3"]{fill:#59636e}.ui [stroke="#232833"]{stroke:#d1d9e0}.ui [fill="#a78bfa"]{fill:#6d3fd4}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g class="ui">
+<rect x=".5" y=".5" width="419" height="522.45" rx="10" fill="#08090c" stroke="#232833"/>
+<text class="key" style="animation-delay:0ms" x="26.0" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">I</text>
+<text class="key" style="animation-delay:45ms" x="34.1" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">n</text>
+<text class="key" style="animation-delay:90ms" x="42.1" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">g</text>
+<text class="key" style="animation-delay:135ms" x="50.2" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">e</text>
+<text class="key" style="animation-delay:180ms" x="58.2" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">n</text>
+<text class="key" style="animation-delay:225ms" x="66.3" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">i</text>
+<text class="key" style="animation-delay:270ms" x="74.4" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">e</text>
+<text class="key" style="animation-delay:315ms" x="82.4" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">r</text>
+<text class="key" style="animation-delay:360ms" x="90.5" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">í</text>
+<text class="key" style="animation-delay:405ms" x="98.5" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">a</text>
+<text class="key" style="animation-delay:495ms" x="114.7" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">I</text>
+<text class="key" style="animation-delay:540ms" x="122.7" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">n</text>
+<text class="key" style="animation-delay:585ms" x="130.8" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">f</text>
+<text class="key" style="animation-delay:630ms" x="138.8" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">o</text>
+<text class="key" style="animation-delay:675ms" x="146.9" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">r</text>
+<text class="key" style="animation-delay:720ms" x="155.0" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">m</text>
+<text class="key" style="animation-delay:765ms" x="163.0" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">á</text>
+<text class="key" style="animation-delay:810ms" x="171.1" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">t</text>
+<text class="key" style="animation-delay:855ms" x="179.1" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">i</text>
+<text class="key" style="animation-delay:900ms" x="187.2" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">c</text>
+<text class="key" style="animation-delay:945ms" x="195.3" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">a</text>
+<text class="key" style="animation-delay:1035ms" x="211.4" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">·</text>
+<text class="key" style="animation-delay:1125ms" x="227.5" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">U</text>
+<text class="key" style="animation-delay:1170ms" x="235.6" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">C</text>
+<text class="key" style="animation-delay:1215ms" x="243.6" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">A</text>
+<text class="key" style="animation-delay:1260ms" x="251.7" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">B</text>
+<text class="key" style="animation-delay:1350ms" x="267.8" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">C</text>
+<text class="key" style="animation-delay:1395ms" x="275.9" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">a</text>
+<text class="key" style="animation-delay:1440ms" x="283.9" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">r</text>
+<text class="key" style="animation-delay:1485ms" x="292.0" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">a</text>
+<text class="key" style="animation-delay:1530ms" x="300.0" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">c</text>
+<text class="key" style="animation-delay:1575ms" x="308.1" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">a</text>
+<text class="key" style="animation-delay:1620ms" x="316.2" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">s</text>
+<rect class="caret" x="328.2" y="47" width="7" height="14" fill="#a78bfa"/>
+<text x="26" y="100" font-size="28" fill="#f2f5f9" class="rise" font-weight="700">PerspectivaHoraria</text>
+<g class="rise" style="animation-delay:300ms"><text x="26" y="136.65" font-size="17" fill="#98a2b3">Arma tu horario universitario</text></g>
+<g class="rise" style="animation-delay:460ms"><text x="26" y="161.3" font-size="17" fill="#98a2b3">arrastrando secciones; los choques se</text></g>
+<g class="rise" style="animation-delay:620ms"><text x="26" y="185.95" font-size="17" fill="#98a2b3">detectan solos.</text></g>
+<g class="grow">
+<rect x="26.0" y="455.45" width="224.6" height="5" fill="#f1e05a"/>
+<rect x="250.6" y="455.45" width="109.0" height="5" fill="#663399"/>
+<rect x="359.6" y="455.45" width="34.4" height="5" fill="#e34c26"/>
+</g>
+<circle cx="30.0" cy="476.45" r="4" fill="#f1e05a"/><text x="40" y="480.45" font-size="12" fill="#98a2b3">JavaScript 61 %</text>
+<circle cx="214.0" cy="476.45" r="4" fill="#663399"/><text x="224" y="480.45" font-size="12" fill="#98a2b3">CSS 30 %</text>
+<circle cx="30.0" cy="496.45" r="4" fill="#e34c26"/><text x="40" y="500.45" font-size="12" fill="#98a2b3">HTML 9 %</text>
+</g>
+<svg x="57" y="199.95" width="306" height="230" viewBox="0 0 360 270">
+<style>
+@keyframes art-drop{0%{transform:translate(52px,-46px)}12%{transform:translate(52px,-46px)}42%,86%{transform:none}100%{transform:translate(52px,-46px)}}
+.art-drop{animation:art-drop 8s ease-in-out infinite}
+@keyframes art-slot{0%,38%{opacity:1}44%,88%{opacity:0}96%,100%{opacity:1}}
+.art-slot{animation:art-slot 8s ease-in-out infinite}
+@keyframes art-clash{0%,100%{transform:none}25%{transform:translateY(-3px)}50%{transform:none}75%{transform:translateY(-3px)}}
+.art-clash{animation:art-clash 1.6s ease-in-out infinite}
+@keyframes art-glow{50%{opacity:.35}}
+.art-glow{animation:art-glow 1.6s ease-in-out infinite}
+</style>
+<polygon points="31.5,144.0 178.7,229.0 178.7,220.0 31.5,135.0" fill="#5b6475" /><polygon points="178.7,229.0 343.2,134.0 343.2,125.0 178.7,220.0" fill="#475063" /><polygon points="196.0,40.0 343.2,125.0 178.7,220.0 31.5,135.0" fill="#2b313d" />
+<polygon points="208.1,50.0 338.0,125.0 327.6,131.0 197.7,56.0" fill="#475063" /><polygon points="183.0,50.5 192.5,56.0 47.0,140.0 37.5,134.5" fill="#475063" />
+<polygon points="211.6,56.0 223.7,63.0 220.2,65.0 208.1,58.0" fill="#d8ccff" />
+<polygon points="237.6,71.0 249.7,78.0 246.2,80.0 234.1,73.0" fill="#d8ccff" />
+<polygon points="263.5,86.0 275.7,93.0 272.2,95.0 260.1,88.0" fill="#d8ccff" />
+<polygon points="289.5,101.0 301.7,108.0 298.2,110.0 286.1,103.0" fill="#d8ccff" />
+<polygon points="315.5,116.0 327.6,123.0 324.2,125.0 312.0,118.0" fill="#d8ccff" />
+<polygon points="176.9,56.0 183.0,59.5 179.9,61.3 173.8,57.8" fill="#aab2c0" />
+<polygon points="157.9,67.0 164.0,70.5 160.8,72.3 154.8,68.8" fill="#aab2c0" />
+<polygon points="138.8,78.0 144.9,81.5 141.8,83.3 135.7,79.8" fill="#aab2c0" />
+<polygon points="119.8,89.0 125.9,92.5 122.7,94.3 116.7,90.8" fill="#aab2c0" />
+<polygon points="100.7,100.0 106.8,103.5 103.7,105.3 97.6,101.8" fill="#aab2c0" />
+<polygon points="81.7,111.0 87.8,114.5 84.6,116.3 78.6,112.8" fill="#aab2c0" />
+<polygon points="62.6,122.0 68.7,125.5 65.6,127.3 59.5,123.8" fill="#aab2c0" />
+<path  d="M195.1 57.5L49.6 141.5" fill="none" stroke="#5b6475" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path  d="M221.1 72.5L75.6 156.5" fill="none" stroke="#5b6475" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path  d="M247.1 87.5L101.6 171.5" fill="none" stroke="#5b6475" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path  d="M273.1 102.5L127.6 186.5" fill="none" stroke="#5b6475" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path  d="M299.1 117.5L153.6 201.5" fill="none" stroke="#5b6475" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path  d="M325.0 132.5L179.5 216.5" fill="none" stroke="#5b6475" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path  d="M195.1 57.5L325.0 132.5" fill="none" stroke="#5b6475" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path  d="M176.1 68.5L306.0 143.5" fill="none" stroke="#5b6475" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path  d="M157.0 79.5L286.9 154.5" fill="none" stroke="#5b6475" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path  d="M138.0 90.5L267.9 165.5" fill="none" stroke="#5b6475" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path  d="M118.9 101.5L248.8 176.5" fill="none" stroke="#5b6475" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path  d="M99.9 112.5L229.8 187.5" fill="none" stroke="#5b6475" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path  d="M80.8 123.5L210.7 198.5" fill="none" stroke="#5b6475" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path  d="M61.8 134.5L191.7 209.5" fill="none" stroke="#5b6475" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<polygon points="160.5,79.5 183.0,92.5 183.0,81.5 160.5,68.5" fill="#a78bfa" /><polygon points="183.0,92.5 217.7,72.5 217.7,61.5 183.0,81.5" fill="#6d4fd0" /><polygon points="195.1,48.5 217.7,61.5 183.0,81.5 160.5,68.5" fill="#d8ccff" /><polygon points="195.1,53.2 207.3,60.2 204.1,62.0 192.0,55.0" fill="#fff" /><polygon points="189.1,56.7 197.7,61.7 195.1,63.2 186.5,58.2" fill="#fff" fill-opacity=".65"/>
+<polygon points="212.5,109.5 235.0,122.5 235.0,111.5 212.5,98.5" fill="#22d3ee" /><polygon points="235.0,122.5 269.6,102.5 269.6,91.5 235.0,111.5" fill="#0e8ba0" /><polygon points="247.1,78.5 269.6,91.5 235.0,111.5 212.5,98.5" fill="#a5eef8" /><polygon points="247.1,83.2 259.2,90.2 256.1,92.0 244.0,85.0" fill="#fff" /><polygon points="241.0,86.7 249.7,91.7 247.1,93.2 238.4,88.2" fill="#fff" fill-opacity=".65"/>
+<polygon points="167.4,105.5 189.9,118.5 189.9,107.5 167.4,94.5" fill="#4c8dff" /><polygon points="189.9,118.5 224.6,98.5 224.6,87.5 189.9,107.5" fill="#2a5fc4" /><polygon points="202.1,74.5 224.6,87.5 189.9,107.5 167.4,94.5" fill="#a9c8ff" /><polygon points="202.1,79.2 214.2,86.2 211.1,88.0 198.9,81.0" fill="#fff" /><polygon points="196.0,82.7 204.7,87.7 202.1,89.2 193.4,84.2" fill="#fff" fill-opacity=".65"/>
+<polygon points="103.3,112.5 125.9,125.5 125.9,114.5 103.3,101.5" fill="#f0a44b" /><polygon points="125.9,125.5 160.5,105.5 160.5,94.5 125.9,114.5" fill="#b8732a" /><polygon points="138.0,81.5 160.5,94.5 125.9,114.5 103.3,101.5" fill="#ffd19a" /><polygon points="138.0,86.2 150.1,93.2 147.0,95.0 134.9,88.0" fill="#fff" /><polygon points="131.9,89.7 140.6,94.7 138.0,96.2 129.3,91.2" fill="#fff" fill-opacity=".65"/>
+<polygon points="283.5,128.5 306.0,141.5 306.0,130.5 283.5,117.5" fill="#f0a44b" /><polygon points="306.0,141.5 321.6,132.5 321.6,121.5 306.0,130.5" fill="#b8732a" /><polygon points="299.1,108.5 321.6,121.5 306.0,130.5 283.5,117.5" fill="#ffd19a" /><polygon points="299.1,113.2 311.2,120.2 308.1,122.0 295.9,115.0" fill="#fff" />
+<polygon points="219.4,135.5 241.9,148.5 241.9,137.5 219.4,124.5" fill="#a78bfa" /><polygon points="241.9,148.5 276.5,128.5 276.5,117.5 241.9,137.5" fill="#6d4fd0" /><polygon points="254.0,104.5 276.5,117.5 241.9,137.5 219.4,124.5" fill="#d8ccff" /><polygon points="254.0,109.2 266.1,116.2 263.0,118.0 250.9,111.0" fill="#fff" /><polygon points="248.0,112.7 256.6,117.7 254.0,119.2 245.4,114.2" fill="#fff" fill-opacity=".65"/>
+<g class="art-slot" opacity="0"><polygon points="189.9,122.1 212.5,135.1 177.8,155.1 155.3,142.1" fill="#3ecf8e" fill-opacity=".35"/><path  d="M189.9 122.5L212.5 135.5L177.8 155.5L155.3 142.5L189.9 122.5" fill="none" stroke="#3ecf8e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/></g>
+<polygon points="226.3,161.5 248.8,174.5 248.8,163.5 226.3,150.5" fill="#22d3ee" /><polygon points="248.8,174.5 283.5,154.5 283.5,143.5 248.8,163.5" fill="#0e8ba0" /><polygon points="260.9,130.5 283.5,143.5 248.8,163.5 226.3,150.5" fill="#a5eef8" /><polygon points="260.9,135.2 273.1,142.2 270.0,144.0 257.8,137.0" fill="#fff" /><polygon points="254.9,138.7 263.5,143.7 260.9,145.2 252.3,140.2" fill="#fff" fill-opacity=".65"/>
+<polygon points="91.2,149.5 113.7,162.5 113.7,151.5 91.2,138.5" fill="#22d3ee" /><polygon points="113.7,162.5 148.4,142.5 148.4,131.5 113.7,151.5" fill="#0e8ba0" /><polygon points="125.9,118.5 148.4,131.5 113.7,151.5 91.2,138.5" fill="#a5eef8" /><polygon points="125.9,123.2 138.0,130.2 134.9,132.0 122.7,125.0" fill="#fff" /><polygon points="119.8,126.7 128.5,131.7 125.9,133.2 117.2,128.2" fill="#fff" fill-opacity=".65"/>
+<polygon points="143.2,179.5 165.7,192.5 165.7,181.5 143.2,168.5" fill="#f0a44b" /><polygon points="165.7,192.5 200.3,172.5 200.3,161.5 165.7,181.5" fill="#b8732a" /><polygon points="177.8,148.5 200.3,161.5 165.7,181.5 143.2,168.5" fill="#ffd19a" /><polygon points="177.8,153.2 189.9,160.2 186.8,162.0 174.7,155.0" fill="#fff" /><polygon points="171.8,156.7 180.4,161.7 177.8,163.2 169.2,158.2" fill="#fff" fill-opacity=".65"/>
+<polygon points="169.2,194.5 191.7,207.5 191.7,196.5 169.2,183.5" fill="#4c8dff" /><polygon points="191.7,207.5 226.3,187.5 226.3,176.5 191.7,196.5" fill="#2a5fc4" /><polygon points="203.8,163.5 226.3,176.5 191.7,196.5 169.2,183.5" fill="#a9c8ff" /><polygon points="203.8,168.2 215.9,175.2 212.8,177.0 200.7,170.0" fill="#fff" /><polygon points="197.7,171.7 206.4,176.7 203.8,178.2 195.1,173.2" fill="#fff" fill-opacity=".65"/>
+<g class="art-clash"><polygon points="94.7,142.5 117.2,155.5 117.2,147.5 94.7,134.5" fill="#e5534b" /><polygon points="117.2,155.5 148.4,137.5 148.4,129.5 117.2,147.5" fill="#a8322c" /><polygon points="125.9,116.5 148.4,129.5 117.2,147.5 94.7,134.5" fill="#ffb3ad" /><polygon points="125.9,121.1 138.0,128.1 134.9,129.9 122.7,122.9" fill="#fff" /></g>
+<g transform="translate(108.4 113.5)"><g class="art-glow"><circle r="12" fill="#e5534b" stroke="#fff" stroke-width="2.200"/><path d="M0 -6V1.500" stroke="#fff" stroke-width="3.200" stroke-linecap="round"/><circle cy="6" r="1.900" fill="#fff"/></g></g>
+<g class="art-drop"><polygon points="155.3,142.5 177.8,155.5 177.8,143.5 155.3,130.5" fill="#3ecf8e" /><polygon points="177.8,155.5 212.5,135.5 212.5,123.5 177.8,143.5" fill="#23895c" /><polygon points="189.9,110.5 212.5,123.5 177.8,143.5 155.3,130.5" fill="#a9efcf" /><polygon points="189.9,115.2 202.1,122.2 198.9,124.0 186.8,117.0" fill="#fff" /><polygon points="183.9,118.7 192.5,123.7 189.9,125.2 181.3,120.2" fill="#fff" fill-opacity=".65"/><path d="M188.2 131.5l4 27l7-7l7 12l6-3.500l-7-12l10-2z" fill="#fff" stroke="#141926" stroke-width="2" stroke-linejoin="round"/></g>
+</svg></svg>

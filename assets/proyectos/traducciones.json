@@ -1,13 +1,13 @@
 {
   "dev-ai-toolkit": {
     "en": {
-      "tagline": "Skills and subagents in one repository, shared by Claude Code, Cursor, OpenCode and other tools.",
-      "badge": "Everything has a review date"
+      "tagline": "Skills and subagents in one repository, shared across Claude Code, Cursor, OpenCode and other tools.",
+      "badge": "Everything has a review-by date"
     }
   },
   "mus3o": {
     "en": {
-      "tagline": "Paste your notes and walk through them as a 3D museum: each concept is an object on its pedestal.",
+      "tagline": "Paste your notes and walk through them as a 3D museum: each concept is an object on a pedestal.",
       "badge": "1st place · Platanus Hack 26"
     }
   },
@@ -19,8 +19,8 @@
   },
   "contextreel": {
     "en": {
-      "tagline": "Write the context once and the studio makes the script, voice, subtitles and final render.",
-      "badge": "Local · works without API keys"
+      "tagline": "Write the brief once and the studio handles the script, voice-over, subtitles and final render.",
+      "badge": "Runs locally · no API keys needed"
     }
   },
   "arrowmaze-game": {
@@ -31,13 +31,13 @@
   },
   "gapto10-cfpp": {
     "en": {
-      "tagline": "Works out the grades you need in your remaining assessments to pass each course.",
-      "badge": "How much you need to pass"
+      "tagline": "Calculates the grades you need on your remaining assessments to pass each course.",
+      "badge": "What you need to pass"
     }
   },
   "PerspectivaHoraria": {
     "en": {
-      "tagline": "Build your university timetable by dragging sections; clashes are detected for you.",
+      "tagline": "Build your class schedule by dragging sections; conflicts are flagged automatically.",
       "badge": "Computer Engineering · UCAB Caracas"
     }
   }

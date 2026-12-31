@@ -26,8 +26,8 @@ TEXTS = {
         "other": "Otros", "footer": "Actualizado el {:%d/%m/%Y} · Lenguajes: repositorios activos, sin HTML, CSS ni cuadernos",
     },
     "en": {
-        "year": "Last year on GitHub", "contributions": "Contributions", "repos": "Active public repositories", "languages": "Languages",
-        "other": "Other", "footer": "Updated {:%Y-%m-%d} · Languages: active repositories, without HTML, CSS or notebooks",
+        "year": "Past year on GitHub", "contributions": "Contributions", "repos": "Active public repositories", "languages": "Languages",
+        "other": "Other", "footer": "Updated {:%Y-%m-%d} · Languages: active repositories, excluding HTML, CSS and notebooks",
     },
 }
 # Oscuro de base, por si el visor no entiende la consulta; en claro cambian solo los colores.

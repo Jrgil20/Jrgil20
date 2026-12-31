@@ -6,11 +6,11 @@
 <g transform="translate(24 24)">
 <text class="t" y="14">Último año en GitHub</text>
 <text y="48">Contribuciones</text>
-<text class="n" x="372" y="48" text-anchor="end">3.358</text>
+<text class="n" x="372" y="48" text-anchor="end">3.365</text>
 <text y="75">Commits</text>
-<text class="n" x="372" y="75" text-anchor="end">2.059</text>
+<text class="n" x="372" y="75" text-anchor="end">2.064</text>
 <text y="102">Pull requests</text>
-<text class="n" x="372" y="102" text-anchor="end">429</text>
+<text class="n" x="372" y="102" text-anchor="end">431</text>
 <text y="129">Repositorios públicos activos</text>
 <text class="n" x="372" y="129" text-anchor="end">34</text>
 </g>
@@ -18,18 +18,18 @@
 <text class="t" y="14">Lenguajes</text>
 <clipPath id="b-es"><rect y="30" width="372" height="10" rx="5"/></clipPath>
 <g clip-path="url(#b-es)">
-<rect x="0.00" y="30" width="199.65" height="10" fill="#3178c6"/>
-<rect x="199.15" y="30" width="110.43" height="10" fill="#3572A5"/>
-<rect x="309.08" y="30" width="27.76" height="10" fill="#f1e05a"/>
-<rect x="336.33" y="30" width="15.17" height="10" fill="#89e051"/>
-<rect x="351.00" y="30" width="11.82" height="10" fill="#00ADD8"/>
-<rect x="362.32" y="30" width="4.76" height="10" fill="#7355dd"/>
-<rect x="366.58" y="30" width="5.92" height="10" fill="#6e7681"/>
+<rect x="0.00" y="30" width="199.29" height="10" fill="#3178c6"/>
+<rect x="198.79" y="30" width="110.90" height="10" fill="#3572A5"/>
+<rect x="309.19" y="30" width="27.71" height="10" fill="#f1e05a"/>
+<rect x="336.40" y="30" width="15.14" height="10" fill="#89e051"/>
+<rect x="351.04" y="30" width="11.80" height="10" fill="#00ADD8"/>
+<rect x="362.34" y="30" width="4.75" height="10" fill="#7355dd"/>
+<rect x="366.59" y="30" width="5.91" height="10" fill="#6e7681"/>
 </g>
 <circle cx="5" cy="61" r="5" fill="#3178c6"/>
-<text x="18" y="66">TypeScript 53,5 %</text>
+<text x="18" y="66">TypeScript 53,4 %</text>
 <circle cx="201" cy="61" r="5" fill="#3572A5"/>
-<text x="214" y="66">Python 29,6 %</text>
+<text x="214" y="66">Python 29,7 %</text>
 <circle cx="5" cy="85" r="5" fill="#f1e05a"/>
 <text x="18" y="90">JavaScript 7,3 %</text>
 <circle cx="201" cy="85" r="5" fill="#89e051"/>
@@ -46,13 +46,13 @@
 </g>
 <g systemLanguage="en">
 <g transform="translate(24 24)">
-<text class="t" y="14">Last year on GitHub</text>
+<text class="t" y="14">Past year on GitHub</text>
 <text y="48">Contributions</text>
-<text class="n" x="372" y="48" text-anchor="end">3,358</text>
+<text class="n" x="372" y="48" text-anchor="end">3,365</text>
 <text y="75">Commits</text>
-<text class="n" x="372" y="75" text-anchor="end">2,059</text>
+<text class="n" x="372" y="75" text-anchor="end">2,064</text>
 <text y="102">Pull requests</text>
-<text class="n" x="372" y="102" text-anchor="end">429</text>
+<text class="n" x="372" y="102" text-anchor="end">431</text>
 <text y="129">Active public repositories</text>
 <text class="n" x="372" y="129" text-anchor="end">34</text>
 </g>
@@ -60,18 +60,18 @@
 <text class="t" y="14">Languages</text>
 <clipPath id="b-en"><rect y="30" width="372" height="10" rx="5"/></clipPath>
 <g clip-path="url(#b-en)">
-<rect x="0.00" y="30" width="199.65" height="10" fill="#3178c6"/>
-<rect x="199.15" y="30" width="110.43" height="10" fill="#3572A5"/>
-<rect x="309.08" y="30" width="27.76" height="10" fill="#f1e05a"/>
-<rect x="336.33" y="30" width="15.17" height="10" fill="#89e051"/>
-<rect x="351.00" y="30" width="11.82" height="10" fill="#00ADD8"/>
-<rect x="362.32" y="30" width="4.76" height="10" fill="#7355dd"/>
-<rect x="366.58" y="30" width="5.92" height="10" fill="#6e7681"/>
+<rect x="0.00" y="30" width="199.29" height="10" fill="#3178c6"/>
+<rect x="198.79" y="30" width="110.90" height="10" fill="#3572A5"/>
+<rect x="309.19" y="30" width="27.71" height="10" fill="#f1e05a"/>
+<rect x="336.40" y="30" width="15.14" height="10" fill="#89e051"/>
+<rect x="351.04" y="30" width="11.80" height="10" fill="#00ADD8"/>
+<rect x="362.34" y="30" width="4.75" height="10" fill="#7355dd"/>
+<rect x="366.59" y="30" width="5.91" height="10" fill="#6e7681"/>
 </g>
 <circle cx="5" cy="61" r="5" fill="#3178c6"/>
-<text x="18" y="66">TypeScript 53.5%</text>
+<text x="18" y="66">TypeScript 53.4%</text>
 <circle cx="201" cy="61" r="5" fill="#3572A5"/>
-<text x="214" y="66">Python 29.6%</text>
+<text x="214" y="66">Python 29.7%</text>
 <circle cx="5" cy="85" r="5" fill="#f1e05a"/>
 <text x="18" y="90">JavaScript 7.3%</text>
 <circle cx="201" cy="85" r="5" fill="#89e051"/>
@@ -84,17 +84,17 @@
 <text x="18" y="138">Other 1.5%</text>
 </g>
 <text class="f" x="24" y="367">Updated 2026-12-31</text>
-<text class="f" x="24" y="382">Languages: active repositories, without HTML, CSS or notebooks</text>
+<text class="f" x="24" y="382">Languages: active repositories, excluding HTML, CSS and notebooks</text>
 </g>
 <g>
 <g transform="translate(24 24)">
 <text class="t" y="14">Último año en GitHub</text>
 <text y="48">Contribuciones</text>
-<text class="n" x="372" y="48" text-anchor="end">3.358</text>
+<text class="n" x="372" y="48" text-anchor="end">3.365</text>
 <text y="75">Commits</text>
-<text class="n" x="372" y="75" text-anchor="end">2.059</text>
+<text class="n" x="372" y="75" text-anchor="end">2.064</text>
 <text y="102">Pull requests</text>
-<text class="n" x="372" y="102" text-anchor="end">429</text>
+<text class="n" x="372" y="102" text-anchor="end">431</text>
 <text y="129">Repositorios públicos activos</text>
 <text class="n" x="372" y="129" text-anchor="end">34</text>
 </g>
@@ -102,18 +102,18 @@
 <text class="t" y="14">Lenguajes</text>
 <clipPath id="b-es"><rect y="30" width="372" height="10" rx="5"/></clipPath>
 <g clip-path="url(#b-es)">
-<rect x="0.00" y="30" width="199.65" height="10" fill="#3178c6"/>
-<rect x="199.15" y="30" width="110.43" height="10" fill="#3572A5"/>
-<rect x="309.08" y="30" width="27.76" height="10" fill="#f1e05a"/>
-<rect x="336.33" y="30" width="15.17" height="10" fill="#89e051"/>
-<rect x="351.00" y="30" width="11.82" height="10" fill="#00ADD8"/>
-<rect x="362.32" y="30" width="4.76" height="10" fill="#7355dd"/>
-<rect x="366.58" y="30" width="5.92" height="10" fill="#6e7681"/>
+<rect x="0.00" y="30" width="199.29" height="10" fill="#3178c6"/>
+<rect x="198.79" y="30" width="110.90" height="10" fill="#3572A5"/>
+<rect x="309.19" y="30" width="27.71" height="10" fill="#f1e05a"/>
+<rect x="336.40" y="30" width="15.14" height="10" fill="#89e051"/>
+<rect x="351.04" y="30" width="11.80" height="10" fill="#00ADD8"/>
+<rect x="362.34" y="30" width="4.75" height="10" fill="#7355dd"/>
+<rect x="366.59" y="30" width="5.91" height="10" fill="#6e7681"/>
 </g>
 <circle cx="5" cy="61" r="5" fill="#3178c6"/>
-<text x="18" y="66">TypeScript 53,5 %</text>
+<text x="18" y="66">TypeScript 53,4 %</text>
 <circle cx="201" cy="61" r="5" fill="#3572A5"/>
-<text x="214" y="66">Python 29,6 %</text>
+<text x="214" y="66">Python 29,7 %</text>
 <circle cx="5" cy="85" r="5" fill="#f1e05a"/>
 <text x="18" y="90">JavaScript 7,3 %</text>
 <circle cx="201" cy="85" r="5" fill="#89e051"/>

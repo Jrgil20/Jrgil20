@@ -77,7 +77,7 @@ svg{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
 <text x="26" y="100" font-size="28" fill="#f2f5f9" class="rise-en" font-weight="700">mus3o</text>
 <g class="rise-en" style="animation-delay:300ms"><text x="26" y="136.65" font-size="17" fill="#98a2b3">Paste your notes and walk through them</text></g>
 <g class="rise-en" style="animation-delay:460ms"><text x="26" y="161.3" font-size="17" fill="#98a2b3">as a 3D museum: each concept is an object</text></g>
-<g class="rise-en" style="animation-delay:620ms"><text x="26" y="185.95" font-size="17" fill="#98a2b3">on its pedestal.</text></g>
+<g class="rise-en" style="animation-delay:620ms"><text x="26" y="185.95" font-size="17" fill="#98a2b3">on a pedestal.</text></g>
 <g class="grow-en">
 <rect x="26.0" y="455.45" width="358.2" height="5" fill="#3178c6"/>
 <rect x="384.2" y="455.45" width="9.2" height="5" fill="#663399"/>

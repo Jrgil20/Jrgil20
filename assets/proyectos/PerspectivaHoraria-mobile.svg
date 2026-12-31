@@ -94,9 +94,9 @@ svg{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
 <text class="key k34-en" x="300.0" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">s</text>
 <g class="pen-en"><rect class="caret-en" x="312.1" y="47" width="7" height="14" fill="#a78bfa"/><rect class="busy-en" x="312.1" y="47" width="7" height="14" fill="#a78bfa"/></g>
 <text x="26" y="100" font-size="28" fill="#f2f5f9" class="rise-en" font-weight="700">PerspectivaHoraria</text>
-<g class="rise-en" style="animation-delay:300ms"><text x="26" y="136.65" font-size="17" fill="#98a2b3">Build your university timetable by</text></g>
-<g class="rise-en" style="animation-delay:460ms"><text x="26" y="161.3" font-size="17" fill="#98a2b3">dragging sections; clashes are detected</text></g>
-<g class="rise-en" style="animation-delay:620ms"><text x="26" y="185.95" font-size="17" fill="#98a2b3">for you.</text></g>
+<g class="rise-en" style="animation-delay:300ms"><text x="26" y="136.65" font-size="17" fill="#98a2b3">Build your class schedule by dragging</text></g>
+<g class="rise-en" style="animation-delay:460ms"><text x="26" y="161.3" font-size="17" fill="#98a2b3">sections; conflicts are flagged</text></g>
+<g class="rise-en" style="animation-delay:620ms"><text x="26" y="185.95" font-size="17" fill="#98a2b3">automatically.</text></g>
 <g class="grow-en">
 <rect x="26.0" y="455.45" width="224.6" height="5" fill="#f1e05a"/>
 <rect x="250.6" y="455.45" width="109.0" height="5" fill="#663399"/>

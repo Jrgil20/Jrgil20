@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="523.45" viewBox="0 0 420 523.45" role="img" aria-label="Edge Clean Copilot: A small language model that runs offline and refactors TypeScript snippets toward Clean Architecture.">
+<title>Edge Clean Copilot: A small language model that runs offline and refactors TypeScript snippets toward Clean Architecture.</title>
+<style>
+svg{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}.rise{animation:rise .7s ease-out backwards}@keyframes key{from{opacity:0}}.key{animation:key 1ms backwards}@keyframes caret{50%{opacity:0}}.caret{animation:caret 1.1s steps(1) infinite}@keyframes grow{from{transform:scaleX(0)}}.grow{transform-origin:26px 0;animation:grow 1.4s .5s ease-out backwards}
+@media (prefers-color-scheme:light){.ui [fill="#08090c"]{fill:#ffffff}.ui [fill="#f2f5f9"]{fill:#1f2328}.ui [fill="#98a2b3"]{fill:#59636e}.ui [stroke="#232833"]{stroke:#d1d9e0}.ui [fill="#a78bfa"]{fill:#6d3fd4}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g class="ui">
+<rect x=".5" y=".5" width="419" height="522.45" rx="10" fill="#08090c" stroke="#232833"/>
+<text class="key" style="animation-delay:0ms" x="26.0" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">P</text>
+<text class="key" style="animation-delay:45ms" x="34.1" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">r</text>
+<text class="key" style="animation-delay:90ms" x="42.1" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">o</text>
+<text class="key" style="animation-delay:135ms" x="50.2" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">o</text>
+<text class="key" style="animation-delay:180ms" x="58.2" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">f</text>
+<text class="key" style="animation-delay:270ms" x="74.4" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">o</text>
+<text class="key" style="animation-delay:315ms" x="82.4" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">f</text>
+<text class="key" style="animation-delay:405ms" x="98.5" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">c</text>
+<text class="key" style="animation-delay:450ms" x="106.6" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">o</text>
+<text class="key" style="animation-delay:495ms" x="114.7" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">n</text>
+<text class="key" style="animation-delay:540ms" x="122.7" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">c</text>
+<text class="key" style="animation-delay:585ms" x="130.8" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">e</text>
+<text class="key" style="animation-delay:630ms" x="138.8" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">p</text>
+<text class="key" style="animation-delay:675ms" x="146.9" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">t</text>
+<text class="key" style="animation-delay:765ms" x="163.0" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">·</text>
+<text class="key" style="animation-delay:855ms" x="179.1" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">1</text>
+<text class="key" style="animation-delay:900ms" x="187.2" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">.</text>
+<text class="key" style="animation-delay:945ms" x="195.3" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">5</text>
+<text class="key" style="animation-delay:990ms" x="203.3" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">B</text>
+<text class="key" style="animation-delay:1080ms" x="219.4" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">p</text>
+<text class="key" style="animation-delay:1125ms" x="227.5" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">a</text>
+<text class="key" style="animation-delay:1170ms" x="235.6" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">r</text>
+<text class="key" style="animation-delay:1215ms" x="243.6" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">a</text>
+<text class="key" style="animation-delay:1260ms" x="251.7" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">m</text>
+<text class="key" style="animation-delay:1305ms" x="259.7" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">e</text>
+<text class="key" style="animation-delay:1350ms" x="267.8" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">t</text>
+<text class="key" style="animation-delay:1395ms" x="275.9" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">e</text>
+<text class="key" style="animation-delay:1440ms" x="283.9" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">r</text>
+<text class="key" style="animation-delay:1485ms" x="292.0" y="58" font-size="13.0" fill="#a78bfa" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace">s</text>
+<rect class="caret" x="304.0" y="47" width="7" height="14" fill="#a78bfa"/>
+<text x="26" y="100" font-size="28" fill="#f2f5f9" class="rise" font-weight="700">Edge Clean Copilot</text>
+<g class="rise" style="animation-delay:300ms"><text x="26" y="136.65" font-size="17" fill="#98a2b3">A small language model that runs offline</text></g>
+<g class="rise" style="animation-delay:460ms"><text x="26" y="161.3" font-size="17" fill="#98a2b3">and refactors TypeScript snippets</text></g>
+<g class="rise" style="animation-delay:620ms"><text x="26" y="185.95" font-size="17" fill="#98a2b3">toward Clean Architecture.</text></g>
+<g class="grow">
+<rect x="26.0" y="455.45" width="196.4" height="5" fill="#3572a5"/>
+<rect x="222.4" y="455.45" width="70.6" height="5" fill="#3178c6"/>
+<rect x="293.0" y="455.45" width="49.6" height="5" fill="#e34c26"/>
+<rect x="342.6" y="455.45" width="51.4" height="5" fill="#4b5563"/>
+</g>
+<circle cx="30.0" cy="476.45" r="4" fill="#3572a5"/><text x="40" y="480.45" font-size="12" fill="#98a2b3">Python 53 %</text>
+<circle cx="214.0" cy="476.45" r="4" fill="#3178c6"/><text x="224" y="480.45" font-size="12" fill="#98a2b3">TypeScript 19 %</text>
+<circle cx="30.0" cy="496.45" r="4" fill="#e34c26"/><text x="40" y="500.45" font-size="12" fill="#98a2b3">HTML 13 %</text>
+<circle cx="214.0" cy="496.45" r="4" fill="#4b5563"/><text x="224" y="500.45" font-size="12" fill="#98a2b3">Other 14 %</text>
+</g>
+<svg x="57" y="199.95" width="306" height="230" viewBox="0 0 360 270">
+<style>@media (prefers-color-scheme:light){.art-lid{fill:#0f1218;stroke:#475063}.art-base{fill:#1a1f29;stroke:#475063}.art-edge{fill:#475063}.art-keys{stroke:#323947}.art-pad{fill:#232a36}}
+@keyframes art-k0{0%,2.0%{transform:translate(-63px,82px) rotate(12deg)}16.0%,76.0%{transform:none}88.0%,100%{transform:translate(-63px,82px) rotate(12deg)}}.art-b0{animation:art-k0 11s cubic-bezier(.6,0,.3,1) infinite}
+@keyframes art-k1{0%,2.9%{transform:translate(22px,82px) rotate(-36deg)}16.9%,76.5%{transform:none}88.5%,100%{transform:translate(22px,82px) rotate(-36deg)}}.art-b1{animation:art-k1 11s cubic-bezier(.6,0,.3,1) infinite}
+@keyframes art-k2{0%,3.8%{transform:translate(-14px,152px) rotate(-31deg)}17.8%,77.1%{transform:none}89.1%,100%{transform:translate(-14px,152px) rotate(-31deg)}}.art-b2{animation:art-k2 11s cubic-bezier(.6,0,.3,1) infinite}
+@keyframes art-k3{0%,4.7%{transform:translate(-86px,87px) rotate(-3deg)}18.7%,77.6%{transform:none}89.6%,100%{transform:translate(-86px,87px) rotate(-3deg)}}.art-b3{animation:art-k3 11s cubic-bezier(.6,0,.3,1) infinite}
+@keyframes art-k4{0%,5.6%{transform:translate(40px,73px) rotate(-5deg)}19.6%,78.2%{transform:none}90.2%,100%{transform:translate(40px,73px) rotate(-5deg)}}.art-b4{animation:art-k4 11s cubic-bezier(.6,0,.3,1) infinite}
+@keyframes art-k5{0%,6.5%{transform:translate(5px,101px) rotate(-5deg)}20.5%,78.7%{transform:none}90.7%,100%{transform:translate(5px,101px) rotate(-5deg)}}.art-b5{animation:art-k5 11s cubic-bezier(.6,0,.3,1) infinite}
+@keyframes art-k6{0%,7.4%{transform:translate(89px,124px) rotate(1deg)}21.4%,79.2%{transform:none}91.2%,100%{transform:translate(89px,124px) rotate(1deg)}}.art-b6{animation:art-k6 11s cubic-bezier(.6,0,.3,1) infinite}
+@keyframes art-k7{0%,8.3%{transform:translate(-30px,172px) rotate(9deg)}22.3%,79.8%{transform:none}91.8%,100%{transform:translate(-30px,172px) rotate(9deg)}}.art-b7{animation:art-k7 11s cubic-bezier(.6,0,.3,1) infinite}
+@keyframes art-k8{0%,9.2%{transform:translate(-105px,138px) rotate(11deg)}23.2%,80.3%{transform:none}92.3%,100%{transform:translate(-105px,138px) rotate(11deg)}}.art-b8{animation:art-k8 11s cubic-bezier(.6,0,.3,1) infinite}
+@keyframes art-k9{0%,10.1%{transform:translate(-66px,63px) rotate(22deg)}24.1%,80.9%{transform:none}92.9%,100%{transform:translate(-66px,63px) rotate(22deg)}}.art-b9{animation:art-k9 11s cubic-bezier(.6,0,.3,1) infinite}
+@keyframes art-k10{0%,11.0%{transform:translate(-32px,54px) rotate(32deg)}25.0%,81.4%{transform:none}93.4%,100%{transform:translate(-32px,54px) rotate(32deg)}}.art-b10{animation:art-k10 11s cubic-bezier(.6,0,.3,1) infinite}
+@keyframes art-k11{0%,11.9%{transform:translate(116px,56px) rotate(-1deg)}25.9%,81.9%{transform:none}93.9%,100%{transform:translate(116px,56px) rotate(-1deg)}}.art-b11{animation:art-k11 11s cubic-bezier(.6,0,.3,1) infinite}
+@keyframes art-k12{0%,12.8%{transform:translate(77px,160px) rotate(27deg)}26.8%,82.5%{transform:none}94.5%,100%{transform:translate(77px,160px) rotate(27deg)}}.art-b12{animation:art-k12 11s cubic-bezier(.6,0,.3,1) infinite}
+@keyframes art-k13{0%,13.7%{transform:translate(-44px,179px) rotate(-2deg)}27.7%,83.0%{transform:none}95.0%,100%{transform:translate(-44px,179px) rotate(-2deg)}}.art-b13{animation:art-k13 11s cubic-bezier(.6,0,.3,1) infinite}
+@keyframes art-k14{0%,14.6%{transform:translate(-77px,134px) rotate(1deg)}28.6%,83.6%{transform:none}95.6%,100%{transform:translate(-77px,134px) rotate(1deg)}}.art-b14{animation:art-k14 11s cubic-bezier(.6,0,.3,1) infinite}
+@keyframes art-ring{0%,12%{opacity:.18}34%,78%{opacity:1}96%,100%{opacity:.18}}.art-ring{animation:art-ring 11s ease-in-out infinite}@keyframes art-core{50%{transform:scale(1.18)}}.art-core{animation:art-core 2.8s ease-in-out infinite}@keyframes art-scan{0%{transform:translateY(0);opacity:0}10%,80%{opacity:.9}100%{transform:translateY(-150px);opacity:0}}.art-scan{opacity:0;animation:art-scan 5.5s linear infinite}</style>
+<path d="M70 8H290Q298 8 298 16V188H62V16Q62 8 70 8Z" class="art-lid" fill="#6b7588" stroke="#c3cad6" stroke-width="2"/><path d="M72 18H288V180H72Z" fill="#0b0d13" stroke="#232833"/>
+<path d="M62 188H298L340 246Q342 252 334 252H26Q18 252 20 246Z" class="art-base" fill="#7d879a" stroke="#c3cad6" stroke-width="2"/><path d="M20 247Q19 258 30 258H330Q341 258 340 247Q341 252 334 252H26Q19 252 20 247Z" class="art-edge" fill="#4a5263"/>
+<path d="M74 198H286" class="art-keys" stroke="#1c212a" stroke-width="7" stroke-dasharray="14.9 3"/>
+<path d="M66 209H294" class="art-keys" stroke="#1c212a" stroke-width="7" stroke-dasharray="16.2 3"/>
+<path d="M58 220H302" class="art-keys" stroke="#1c212a" stroke-width="7" stroke-dasharray="17.6 3"/>
+<path d="M140 233H220L224 247H136Z" class="art-pad" fill="#98a2b3"/>
+<g class="art-ring"><polygon points="269.0,104.0 224.5,170.3 135.5,170.3 91.0,104.0 135.5,37.7 224.5,37.7" fill="#475063" fill-opacity="0.0" stroke="#475063" stroke-width="1.5" stroke-linejoin="round"/></g>
+<g class="art-ring"><polygon points="241.0,104.0 210.5,149.4 149.5,149.4 119.0,104.0 149.5,58.6 210.5,58.6" fill="#f2f5f9" fill-opacity="0.04" stroke="#f2f5f9" stroke-width="1.5" stroke-linejoin="round"/></g>
+<g class="art-ring"><polygon points="213.0,104.0 196.5,128.6 163.5,128.6 147.0,104.0 163.5,79.4 196.5,79.4" fill="#a78bfa" fill-opacity="0.16" stroke="#a78bfa" stroke-width="2" stroke-linejoin="round"/></g>
+<g transform="translate(180 104)"><circle class="art-core" r="7" fill="#3ecf8e"/></g>
+<path class="art-scan" d="M78 176H282" stroke="#a78bfa" stroke-width="1.5"/>
+<g transform="translate(204.7 117.3)"><g class="art-b0"><rect x="-11.0" y="-5" width="22" height="10" rx="5" fill="#a78bfa"/><rect x="-7.0" y="-1.2" width="10" height="2.4" rx="1.2" fill="#08090c" fill-opacity=".55"/></g></g>
+<g transform="translate(155.3 117.3)"><g class="art-b1"><rect x="-11.0" y="-5" width="22" height="10" rx="5" fill="#a78bfa"/><rect x="-7.0" y="-1.2" width="10" height="2.4" rx="1.2" fill="#08090c" fill-opacity=".55"/></g></g>
+<g transform="translate(180.0 77.4)"><g class="art-b2"><rect x="-11.0" y="-5" width="22" height="10" rx="5" fill="#a78bfa"/><rect x="-7.0" y="-1.2" width="10" height="2.4" rx="1.2" fill="#08090c" fill-opacity=".55"/></g></g>
+<g transform="translate(225.7 128.6)"><g class="art-b3"><rect x="-15.0" y="-5" width="30" height="10" rx="5" fill="#f2f5f9"/><rect x="-11.0" y="-1.2" width="14" height="2.4" rx="1.2" fill="#08090c" fill-opacity=".55"/></g></g>
+<g transform="translate(180.0 153.1)"><g class="art-b4"><rect x="-15.0" y="-5" width="30" height="10" rx="5" fill="#f2f5f9"/><rect x="-11.0" y="-1.2" width="14" height="2.4" rx="1.2" fill="#08090c" fill-opacity=".55"/></g></g>
+<g transform="translate(134.3 128.6)"><g class="art-b5"><rect x="-15.0" y="-5" width="30" height="10" rx="5" fill="#f2f5f9"/><rect x="-11.0" y="-1.2" width="14" height="2.4" rx="1.2" fill="#08090c" fill-opacity=".55"/></g></g>
+<g transform="translate(134.3 79.4)"><g class="art-b6"><rect x="-15.0" y="-5" width="30" height="10" rx="5" fill="#f2f5f9"/><rect x="-11.0" y="-1.2" width="14" height="2.4" rx="1.2" fill="#08090c" fill-opacity=".55"/></g></g>
+<g transform="translate(180.0 54.9)"><g class="art-b7"><rect x="-15.0" y="-5" width="30" height="10" rx="5" fill="#f2f5f9"/><rect x="-11.0" y="-1.2" width="14" height="2.4" rx="1.2" fill="#08090c" fill-opacity=".55"/></g></g>
+<g transform="translate(225.7 79.4)"><g class="art-b8"><rect x="-15.0" y="-5" width="30" height="10" rx="5" fill="#f2f5f9"/><rect x="-11.0" y="-1.2" width="14" height="2.4" rx="1.2" fill="#08090c" fill-opacity=".55"/></g></g>
+<g transform="translate(246.7 139.8)"><g class="art-b9"><rect x="-16.0" y="-5" width="32" height="10" rx="5" fill="#7d8696"/><rect x="-12.0" y="-1.2" width="14" height="2.4" rx="1.2" fill="#08090c" fill-opacity=".55"/></g></g>
+<g transform="translate(180.0 175.7)"><g class="art-b10"><rect x="-16.0" y="-5" width="32" height="10" rx="5" fill="#7d8696"/><rect x="-12.0" y="-1.2" width="14" height="2.4" rx="1.2" fill="#08090c" fill-opacity=".55"/></g></g>
+<g transform="translate(113.3 139.8)"><g class="art-b11"><rect x="-16.0" y="-5" width="32" height="10" rx="5" fill="#7d8696"/><rect x="-12.0" y="-1.2" width="14" height="2.4" rx="1.2" fill="#08090c" fill-opacity=".55"/></g></g>
+<g transform="translate(113.3 68.2)"><g class="art-b12"><rect x="-16.0" y="-5" width="32" height="10" rx="5" fill="#7d8696"/><rect x="-12.0" y="-1.2" width="14" height="2.4" rx="1.2" fill="#08090c" fill-opacity=".55"/></g></g>
+<g transform="translate(180.0 32.3)"><g class="art-b13"><rect x="-16.0" y="-5" width="32" height="10" rx="5" fill="#7d8696"/><rect x="-12.0" y="-1.2" width="14" height="2.4" rx="1.2" fill="#08090c" fill-opacity=".55"/></g></g>
+<g transform="translate(246.7 68.2)"><g class="art-b14"><rect x="-16.0" y="-5" width="32" height="10" rx="5" fill="#7d8696"/><rect x="-12.0" y="-1.2" width="14" height="2.4" rx="1.2" fill="#08090c" fill-opacity=".55"/></g></g>
+</svg></svg>

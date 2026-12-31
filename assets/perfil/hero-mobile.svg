@@ -44,7 +44,7 @@ svg{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
 <g class="pen"><rect class="caret" x="344.3" y="47" width="7" height="14" fill="#4c8dff"/><rect class="busy" x="344.3" y="47" width="7" height="14" fill="#4c8dff"/></g>
 <text x="26" y="128" font-size="56" fill="#f2f5f9" class="rise" font-weight="700">Jesus Gil</text>
 <g class="rise" style="animation-delay:300ms"><text x="26" y="171.9" font-size="22" fill="#98a2b3">Backend &amp; Applied AI</text></g>
-<g class="rise" style="animation-delay:460ms"><text x="26" y="200.9" font-size="18" fill="#98a2b3">Ingeniero de Software</text></g>
+<g class="rise" style="animation-delay:460ms"><switch><text systemLanguage="es" x="26" y="200.9" font-size="18" fill="#98a2b3">Ingeniero de Software</text><text systemLanguage="en" x="26" y="200.9" font-size="18" fill="#98a2b3">Software Engineer</text><text x="26" y="200.9" font-size="18" fill="#98a2b3">Ingeniero de Software</text></switch></g>
 
 </g>
 <svg x="41.7" y="214.9" width="337" height="252" viewBox="0 0 360 270">

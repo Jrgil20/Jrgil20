@@ -1,0 +1,44 @@
+{
+  "dev-ai-toolkit": {
+    "en": {
+      "tagline": "Skills and subagents in one repository, shared by Claude Code, Cursor, OpenCode and other tools.",
+      "badge": "Everything has a review date"
+    }
+  },
+  "mus3o": {
+    "en": {
+      "tagline": "Paste your notes and walk through them as a 3D museum: each concept is an object on its pedestal.",
+      "badge": "1st place · Platanus Hack 26"
+    }
+  },
+  "edge-clean-copilot": {
+    "es": {
+      "tagline": "Un modelo de lenguaje pequeño que funciona sin conexión y refactoriza TypeScript hacia Clean Architecture.",
+      "badge": "Prueba de concepto · 1.5B parámetros"
+    }
+  },
+  "contextreel": {
+    "en": {
+      "tagline": "Write the context once and the studio makes the script, voice, subtitles and final render.",
+      "badge": "Local · works without API keys"
+    }
+  },
+  "arrowmaze-game": {
+    "en": {
+      "tagline": "A puzzle game: steer arrows across a board of connected nodes.",
+      "badge": "Clean Architecture in 4 layers"
+    }
+  },
+  "gapto10-cfpp": {
+    "en": {
+      "tagline": "Works out the grades you need in your remaining assessments to pass each course.",
+      "badge": "How much you need to pass"
+    }
+  },
+  "PerspectivaHoraria": {
+    "en": {
+      "tagline": "Build your university timetable by dragging sections; clashes are detected for you.",
+      "badge": "Computer Engineering · UCAB Caracas"
+    }
+  }
+}

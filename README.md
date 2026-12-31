@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/perfil/hero-mobile.svg" />
-  <img src="./assets/perfil/hero.svg" width="784" alt="Jr. Gil, Jesus Gil (@Jrgil20): Backend & AI Systems, Caracas, Venezuela" />
+  <img src="./assets/perfil/hero.svg" width="784" alt="Jr. Gil, Jesus Gil (@Jrgil20): Backend & Applied AI, Ingeniero de Software, Caracas, Venezuela" />
 </picture>
 
 <p align="center">
@@ -22,8 +22,6 @@
     <img src="https://img.shields.io/badge/GitHub-Foundations_Certified-181717?style=for-the-badge&logo=github&logoColor=white" height="28" alt="GitHub Foundations" />
   </a>
 </p>
-
-Soy **Ingeniero de Software** enfocado en **backend y sistemas de IA**. Curso la tesis de **Ingeniería Informática en la UCAB** y trabajo en backend en producción para clientes de EE. UU.
 
 ## 🚀 Proyectos destacados
 

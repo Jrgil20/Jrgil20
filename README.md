@@ -10,10 +10,10 @@
     <img src="https://img.shields.io/badge/Portafolio-jrgil20.github.io-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" height="28" alt="Portafolio" />
   </a>
   <a href="https://www.linkedin.com/in/jesus-r-gil/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Jesus_Gil-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="28" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Jesus_Gil-0077B5?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSJ3aGl0ZSIgdmlld0JveD0iMCAwIDI0IDI0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D" height="28" alt="LinkedIn" />
   </a>
   <a href="https://huggingface.co/jrgil" target="_blank">
-    <img src="https://img.shields.io/badge/Hugging_Face-jrgil-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" height="28" alt="Hugging Face" />
+    <img src="https://img.shields.io/badge/Hugging_Face-jrgil-6B7280?style=for-the-badge&logo=huggingface&logoColor=FFD21E" height="28" alt="Hugging Face" />
   </a>
   <a href="https://codeforces.com/profile/Jrg20" target="_blank">
     <img src="https://img.shields.io/badge/Codeforces-Jrg20-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" height="28" alt="Codeforces" />
@@ -85,13 +85,13 @@ En comunidad, organizo [eventos tech](https://github.com/Jrgil20?tab=repositorie
 
 <a href="https://lounge.ai/@jrgil20"><img src="https://lounge.ai/api/badge/jrgil20" alt="AI Lounge" height="28"></a>
 <a href="https://t.me/Jr_Gil" target="_blank">
-  <img src="https://img.shields.io/static/v1?message=Telegram&logo=telegram&label=Jr_Gil&color=2CA5E0&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="Telegram" />
+  <img src="https://img.shields.io/badge/Telegram-Jr__Gil-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" height="28" alt="Telegram" />
 </a>
 <a href="https://www.instagram.com/jrg20_u" target="_blank">
-  <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=jrg20_u&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="Instagram" />
+  <img src="https://img.shields.io/badge/Instagram-jrg20__u-833AB4?style=for-the-badge&logo=instagram&logoColor=white" height="28" alt="Instagram" />
 </a>
 <a href="mailto:fariasjr223@gmail.com">
-  <img src="https://img.shields.io/badge/Email-fariasjr223%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="28" alt="Email" />
+  <img src="https://img.shields.io/badge/Email-fariasjr223%40gmail.com-6D4FD0?style=for-the-badge&logo=gmail&logoColor=white" height="28" alt="Email" />
 </a>
 <a href="https://wakatime.com/@d7762116-da4a-46bb-85a2-830cd446d82b" target="_blank">
   <img src="https://wakatime.com/badge/user/d7762116-da4a-46bb-85a2-830cd446d82b.svg?style=for-the-badge" height="28" alt="WakaTime" />

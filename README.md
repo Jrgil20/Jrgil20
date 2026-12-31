@@ -90,9 +90,6 @@ En comunidad, organizo [eventos tech](https://github.com/Jrgil20?tab=repositorie
 <a href="https://www.instagram.com/jrg20_u" target="_blank">
   <img src="https://img.shields.io/badge/Instagram-jrg20__u-833AB4?style=for-the-badge&logo=instagram&logoColor=white" height="28" alt="Instagram" />
 </a>
-<a href="mailto:fariasjr223@gmail.com">
-  <img src="https://img.shields.io/badge/Email-fariasjr223%40gmail.com-6D4FD0?style=for-the-badge&logo=gmail&logoColor=white" height="28" alt="Email" />
-</a>
 <a href="https://wakatime.com/@d7762116-da4a-46bb-85a2-830cd446d82b" target="_blank">
   <img src="https://wakatime.com/badge/user/d7762116-da4a-46bb-85a2-830cd446d82b.svg?style=for-the-badge" height="28" alt="WakaTime" />
 </a>

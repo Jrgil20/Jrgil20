@@ -17,9 +17,21 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      # El kit dibuja; va fijado a un commit para que un cambio suyo no altere el perfil sin avisar.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: Jrgil20/animated-readme-kit
+          ref: 87c1f08b9e2965fdd8296c24adb7ded3a6353a70
+          path: .kit
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - run: pip install --require-hashes -r .kit/requirements-action.txt
       - name: Generar tarjetas
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PYTHONPATH: .kit
         run: python3 scripts/stats.py
       - name: Guardar si cambiaron
         run: |

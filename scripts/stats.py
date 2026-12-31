@@ -1,7 +1,7 @@
 """Genera assets/stats.svg y assets/stats-mobile.svg con datos públicos de GitHub.
 
-Solo biblioteca estándar. Si la API falla, termina con error y no toca las imágenes:
-el README sigue mostrando las de la semana anterior.
+Dibuja con las piezas de https://github.com/Jrgil20/animated-readme-kit, que debe estar en PYTHONPATH.
+Si la API o el kit fallan, termina con error y no toca las imágenes: el README sigue mostrando las de la semana anterior.
 """
 
 import datetime
@@ -10,7 +10,9 @@ import os
 import pathlib
 import sys
 import urllib.request
-from html import escape
+
+from readme_kit.scenes import INK, MUTED, DIM, NARROW, PALETTE, RISE, WIDE, compose, document, label, place_art, renamed, typing
+from readme_kit.verify import check_art, check_files
 
 USER = "Jrgil20"
 OUT = pathlib.Path(__file__).resolve().parent.parent / "assets"
@@ -22,20 +24,16 @@ TOP = 6
 # El navegador de quien mira elige el idioma. El español va delante: Chrome muestra el primero que la persona entienda.
 TEXTS = {
     "es": {
-        "year": "Último año en GitHub", "contributions": "Contribuciones", "repos": "Repositorios públicos activos", "languages": "Lenguajes",
-        "other": "Otros", "footer": "Actualizado el {:%d/%m/%Y} · Lenguajes: repositorios activos, sin HTML, CSS ni cuadernos",
+        "badge": "Último año en GitHub · {:%d/%m/%Y}", "contributions": "contribuciones, semana a semana", "repos": "Repos públicos",
+        "other": "Otros", "notes": ["Cada bloque es una semana; la más reciente, en verde", "Lenguajes de repositorios activos, sin HTML, CSS ni cuadernos"],
     },
     "en": {
-        "year": "Past year on GitHub", "contributions": "Contributions", "repos": "Active public repositories", "languages": "Languages",
-        "other": "Other", "footer": "Updated {:%Y-%m-%d} · Languages: active repositories, excluding HTML, CSS and notebooks",
+        "badge": "Past year on GitHub · {:%Y-%m-%d}", "contributions": "contributions, week by week", "repos": "Public repos",
+        "other": "Other", "notes": ["Each block is one week; the latest is green", "Languages from active repositories, excluding HTML, CSS and notebooks"],
     },
 }
-# Oscuro de base, por si el visor no entiende la consulta; en claro cambian solo los colores.
-STYLE = (
-    "text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;font-size:14px;fill:#e6edf3}"
-    ".t{font-size:17px;font-weight:600;fill:#b392f0}.n{font-weight:600}.f{font-size:11px;fill:#8b949e}.c{fill:#0d1117}"
-    "@media (prefers-color-scheme:light){text{fill:#1f2328}.t{fill:#6f42c1}.f{fill:#59636e}.c{fill:#fff;stroke:#d1d9e0}}"
-)
+ACCENT = PALETTE["violet"]
+ROWS, COLUMNS = 4, 13  # 52 semanas: cada fila es un trimestre
 
 QUERY = """
 query($login: String!, $after: String) {
@@ -44,7 +42,7 @@ query($login: String!, $after: String) {
       totalCommitContributions
       totalPullRequestContributions
       totalPullRequestReviewContributions
-      contributionCalendar { totalContributions }
+      contributionCalendar { totalContributions weeks { contributionDays { contributionCount } } }
     }
     repositories(first: 100, after: $after, ownerAffiliations: OWNER, privacy: PUBLIC) {
       pageInfo { hasNextPage endCursor }
@@ -114,72 +112,113 @@ def written(number, lang, decimals=0):
     return text if lang == "en" else text.translate(str.maketrans(",.", ".,"))
 
 
-def stats_panel(contributions, repos, lang):
-    words = TEXTS[lang]
+def city(weeks):
+    """La ilustración: un bloque por semana, con altura proporcional a sus contribuciones.
+
+    El trimestre más reciente va al fondo. Así los bloques altos no tapan a los demás.
+    """
+    side, inset, start = 22, 2.6, 67
+    most = max(weeks) or 1
+    place = lambda i: (i % COLUMNS, ROWS - 1 - i // COLUMNS)
+    # La escala es una sola para todos: la mayor con la que ningún bloque se sale por arriba.
+    tallest = min([118, *((start + sum(place(i)) * side / 2 - 8) * most / count for i, count in enumerate(weeks) if count)])
+    point = lambda x, y, z=0: (181 - side * (COLUMNS - ROWS) / 2 * 0.866 + (x - y) * side * 0.866, start + (x + y) * side * 0.5 - z)
+    shape = lambda points, fill, extra="": f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in points)}" fill="{fill}"{extra}/>'
+
+    def box(x0, y0, x1, y1, low, high, left, right, top):
+        return (
+            shape([point(x0, y1, low), point(x1, y1, low), point(x1, y1, high), point(x0, y1, high)], left)
+            + shape([point(x1, y1, low), point(x1, y0, low), point(x1, y0, high), point(x1, y1, high)], right)
+            + shape([point(x0, y0, high), point(x1, y0, high), point(x1, y1, high), point(x0, y1, high)], top)
+        )
+
+    # Tonos: izquierda, derecha y techo. De menos a más actividad.
+    levels = [("#6d4fd0", "#523aa3", "#8f74e8"), ("#7f61e0", "#5f45b8", "#a78bfa"), ("#9478ee", "#6d4fd0", "#c4b1ff"), ("#a78bfa", "#7c5ce0", "#e0d6ff")]
+    empty, latest = ("#aab2c0", "#98a2b3", "#c6cedb"), ("#3ecf8e", "#23895c", "#a9efcf")
+    parts = [box(-0.35, -0.35, COLUMNS + 0.35, ROWS + 0.35, -8, 0, "#7d8696", "#5b6475", "#e4e9f1")]
+    gap = inset / side
+    for row in range(ROWS):
+        for column in range(COLUMNS):
+            i = (ROWS - 1 - row) * COLUMNS + column
+            count = weeks[i]
+            high = 2 + tallest * count / most
+            tone = latest if i == len(weeks) - 1 else levels[min(3, int(4 * count / most))] if count else empty
+            corners = column + gap, row + gap, column + 1 - gap, row + 1 - gap
+            x0, y0, x1, y1 = corners
+            roof = [point(x0, y0, high), point(x1, y0, high), point(x1, y1, high), point(x0, y1, high)]
+            # Una luz recorre el año, de la primera semana a la última.
+            parts.append(box(*corners, 0, high, *tone) + shape(roof, "#ffffff", f' class="art-glow" opacity="0" style="animation-delay:{i * 0.09:.2f}s"'))
+    style = "@keyframes art-glow{0%,9%,100%{opacity:0}3%{opacity:.85}}.art-glow{animation:art-glow 8s ease-out infinite}"
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 270"><style>{style}</style>{"".join(parts)}</svg>'
+
+
+def panel(contributions, repos, languages, today, lang, narrow):
+    """Las piezas de la tarjeta en un idioma, con la misma composición que las portadas de proyectos."""
+    words, w, pad = TEXTS[lang], *((NARROW, 26) if narrow else (WIDE, 44))
+    inner, y = w - 2 * pad, 58 if narrow else 66
+    badge, size = words["badge"].format(today), 13
+    step = size * 0.62
+    body = [
+        f'<text class="key k{i}" x="{pad + i * step:.1f}" y="{y}" font-size="{size}" fill="{ACCENT}" font-family="Consolas,\'DejaVu Sans Mono\',Menlo,monospace">{ch}</text>'
+        for i, ch in enumerate(badge) if ch != " "
+    ]
+    caret = f'x="{pad + len(badge) * step + 4:.1f}" y="{y - 11}" width="7" height="14" fill="{ACCENT}"/>'
+    body.append(f'<g class="pen"><rect class="caret" {caret}<rect class="busy" {caret}</g>')
+    y += 58
+    body.append(label(pad, y, written(contributions["contributionCalendar"]["totalContributions"], lang), 44, INK, "rise", weight="700"))
+    y += 30
+    body.append(label(pad, y, words["contributions"], 19 if not narrow else 17, MUTED, "rise"))
+    y += 46
     active = sum(not repo["isArchived"] and not repo["isFork"] for repo in repos)
-    rows = [
-        (words["contributions"], contributions["contributionCalendar"]["totalContributions"]),
-        ("Commits", contributions["totalCommitContributions"]),
-        ("Pull requests", contributions["totalPullRequestContributions"]),
-        (words["repos"], active),
-    ]
-    parts = [f'<text class="t" y="14">{words["year"]}</text>']
-    for i, (label, value) in enumerate(rows):
-        top = 48 + i * 27
-        parts.append(f'<text y="{top}">{escape(label)}</text>')
-        parts.append(f'<text class="n" x="372" y="{top}" text-anchor="end">{written(value, lang)}</text>')
-    return "\n".join(parts)
-
-
-def languages_panel(languages, lang):
-    parts = [
-        f'<text class="t" y="14">{TEXTS[lang]["languages"]}</text>',
-        f'<clipPath id="b-{lang}"><rect y="30" width="372" height="10" rx="5"/></clipPath>',
-        f'<g clip-path="url(#b-{lang})">',
-    ]
-    x = 0.0
+    facts = [("Commits", contributions["totalCommitContributions"]), ("Pull requests", contributions["totalPullRequestContributions"]), (words["repos"], active)]
+    for i, (name, value) in enumerate(facts):
+        x = pad + i * 122
+        body.append(f'<g class="rise" style="animation-delay:{300 + i * 160}ms">{label(x, y, written(value, lang), 22, INK, weight="700")}{label(x, y + 21, name, 13, MUTED)}</g>')
+    top = y + 34 if narrow else 16
+    picture = place_art(city(year(contributions)), w, top, 1 if narrow else 1.1)
+    y = top + 270 * 0.85 + 26 if narrow else 306
+    body.append('<g class="grow">')
+    at = pad
     for _, share, color in languages:
-        width = 372 * share / 100
-        parts.append(f'<rect x="{x:.2f}" y="30" width="{width + 0.5:.2f}" height="10" fill="{escape(color)}"/>')
-        x += width
-    parts.append("</g>")
+        body.append(f'<rect x="{at:.1f}" y="{y:g}" width="{max(inner * share / 100, 0.5):.1f}" height="5" fill="{color}"/>')
+        at += inner * share / 100
+    body.append("</g>")
+    columns = 2 if narrow else 4
     for i, (name, share, color) in enumerate(languages):
-        left, top = (i % 2) * 196, 66 + (i // 2) * 24
+        x, line = pad + i % columns * inner / columns, y + 25 + i // columns * 20
         percent = written(share, lang, 1) + (" %" if lang == "es" else "%")
-        parts.append(f'<circle cx="{left + 5}" cy="{top - 5}" r="5" fill="{escape(color)}"/>')
-        parts.append(f'<text x="{left + 18}" y="{top}">{escape(name or TEXTS[lang]["other"])} {percent}</text>')
-    return "\n".join(parts)
-
-
-def content(stats, languages, today, lang, stacked):
-    """Un solo panel: lado a lado en escritorio, apilado en el teléfono."""
-    height = 400 if stacked else 204
-    second = "translate(24 196)" if stacked else "translate(444 24)"
-    footer = TEXTS[lang]["footer"].format(today)
-    lines = footer.split(" · ") if stacked else [footer]
-    foot = "\n".join(
-        f'<text class="f" x="24" y="{height - 18 - 15 * (len(lines) - 1 - i)}">{escape(line)}</text>'
-        for i, line in enumerate(lines)
+        body.append(f'<circle cx="{x + 4:.1f}" cy="{line - 4:g}" r="4" fill="{color}"/>' + label(x + 14, line, f'{name or words["other"]} {percent}', 12, MUTED))
+    y += 25 + (len(languages) - 1) // columns * 20 + 26
+    notes = words["notes"] if narrow else [". ".join(words["notes"])]
+    for i, note in enumerate(notes):
+        body.append(label(pad, y + i * 16, note, 11, DIM))
+    style = (
+        RISE + typing(badge, step) + "@keyframes caret{50%{opacity:0}}.caret{animation:caret 1.1s steps(1) infinite}"
+        f"@keyframes grow{{from{{transform:scaleX(0)}}}}.grow{{transform-origin:{pad}px 0;animation:grow 1.4s .5s ease-out backwards}}"
     )
-    return f'<g transform="translate(24 24)">\n{stats}\n</g>\n<g transform="{second}">\n{languages}\n</g>\n{foot}'
+    title = f'{badge}: {facts_text(contributions, active, words, lang)}'
+    return document(w, round(y + (len(notes) - 1) * 16 + 22), title, style, "\n".join(body), picture=picture).parts
 
 
-def card(contributions, repos, today, stacked):
-    width, height = (420, 400) if stacked else (840, 204)
+def facts_text(contributions, active, words, lang):
+    total = written(contributions["contributionCalendar"]["totalContributions"], lang)
+    return (
+        f'{total} {words["contributions"]}. Commits: {written(contributions["totalCommitContributions"], lang)}. '
+        f'Pull requests: {written(contributions["totalPullRequestContributions"], lang)}. {words["repos"]}: {active}'
+    )
+
+
+def year(contributions):
+    """Contribuciones de las últimas 52 semanas, de la más antigua a la actual."""
+    weeks = [sum(day["contributionCount"] for day in week["contributionDays"]) for week in contributions["contributionCalendar"]["weeks"]]
+    size = ROWS * COLUMNS
+    return ([0] * size + weeks)[-size:]
+
+
+def card(contributions, repos, today, narrow):
     languages = top_languages(repos)
-    drawn = {lang: content(stats_panel(contributions, repos, lang), languages_panel(languages, lang), today, lang, stacked) for lang in TEXTS}
-    options = [f'<g systemLanguage="{lang}">\n{body}\n</g>' for lang, body in drawn.items()]
-    # Con otro idioma, o si el visor no entiende la condición, queda el del README.
-    options.append(f"<g>\n{drawn['es']}\n</g>")
-    body = "\n".join(options)
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="Actividad y lenguajes de {USER} en GitHub">
-<style>{STYLE}</style>
-<rect class="c" x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="8"/>
-<switch>
-{body}
-</switch>
-</svg>
-"""
+    parts = {lang: panel(contributions, repos, languages, today, lang, narrow) for lang in TEXTS}
+    return compose({lang: part if lang == "es" else renamed(part, f"-{lang}") for lang, part in parts.items()})
 
 
 def main():
@@ -190,9 +229,11 @@ def main():
     today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-4)))
     # Se arman las dos antes de escribir: o se actualizan juntas o ninguna.
     cards = {
-        "stats.svg": card(contributions, repos, today, stacked=False),
-        "stats-mobile.svg": card(contributions, repos, today, stacked=True),
+        "stats.svg": card(contributions, repos, today, narrow=False),
+        "stats-mobile.svg": card(contributions, repos, today, narrow=True),
     }
+    check_art(city(year(contributions)))
+    check_files(cards)
     OUT.mkdir(exist_ok=True)
     for name, svg in cards.items():
         (OUT / name).write_text(svg, encoding="utf-8")

@@ -1,8 +1,9 @@
 <div align="center">
 
-# 👋 Jesús Gil · @Jrgil20
-
-### Backend & AI Systems · Caracas, Venezuela
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/perfil/hero-mobile.svg" />
+  <img src="./assets/perfil/hero.svg" width="784" alt="Jesús Gil (@Jrgil20): Backend & AI Systems, Caracas, Venezuela" />
+</picture>
 
 <p align="center">
   <a href="https://jrgil20.github.io/ProfessionalPortfolio/" target="_blank">

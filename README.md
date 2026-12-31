@@ -25,7 +25,7 @@
 
 ## 🚀 Proyectos destacados
 
-<p align="center"><sub>Cada portada abre su repositorio</sub></p>
+<p align="center"><sub>💡 Click en las portadas para abrir su repositorio</sub></p>
 
 <a href="https://github.com/Jrgil20/dev-ai-toolkit">
   <picture>
